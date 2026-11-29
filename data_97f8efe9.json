@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-11-29 11:29:18 UTC",
+  "datetime": "2026-11-29 19:30:43 UTC",
   "cid": "97f8efe9",
   "name": "Zoro [OP05-067] Z03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,450",
-  "price_int": 8450,
-  "prev_price": "¥8,480",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e4fb1f30-286d-41db-a3eb-3970c3fa1414/2457180.jpeg?size=m",
+  "price": "¥8,280",
+  "price_int": 8280,
+  "prev_price": "¥8,450",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/63278f04-d53a-4f28-be29-d28eb7ec1925/2336634.jpeg?size=m",
   "history": [
     {
       "t": 1794083340,
@@ -96,6 +96,10 @@
     {
       "t": 1795952110,
       "p": 8450
+    },
+    {
+      "t": 1795981159,
+      "p": 8280
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=+R+%5BOP05-067%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
