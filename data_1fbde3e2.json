@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-11-30 01:47:15 UTC",
+  "datetime": "2026-11-30 11:02:11 UTC",
   "cid": "1fbde3e2",
   "name": "Perona",
   "code": "OP06-093",
   "rarity": "SR",
-  "price": "¥16,000",
-  "price_int": 16000,
+  "price": "¥15,999",
+  "price_int": 15999,
   "prev_price": "¥16,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/06d59d84-c1ef-4679-b0bd-924e39e1a1ef/7174117.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/47f1341d-8a6f-4f14-ac52-c99ab8736869/7193447.jpeg?size=m",
   "history": [
     {
       "t": 1794045663,
@@ -72,6 +72,10 @@
     {
       "t": 1795842053,
       "p": 16000
+    },
+    {
+      "t": 1796037258,
+      "p": 15999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC++%5BOP06-093%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
