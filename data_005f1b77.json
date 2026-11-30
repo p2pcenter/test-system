@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-11-29 19:30:43 UTC",
+  "datetime": "2026-11-30 01:47:15 UTC",
   "cid": "005f1b77",
   "name": "Yamato L-SPC [OP06-022]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥45,000",
-  "price_int": 45000,
+  "price": "¥44,000",
+  "price_int": 44000,
   "prev_price": "¥45,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/72556e51-964c-4667-b46f-2c2c054c14e5/977218.jpeg?size=m",
   "history": [
@@ -56,6 +56,10 @@
     {
       "t": 1795733426,
       "p": 45000
+    },
+    {
+      "t": 1796003329,
+      "p": 44000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+L-SPC+%5BOP06-022%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
