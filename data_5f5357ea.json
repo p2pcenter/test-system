@@ -1,22 +1,14 @@
 {
-  "datetime": "2026-11-30 11:02:11 UTC",
+  "datetime": "2026-12-01 00:13:40 UTC",
   "cid": "5f5357ea",
   "name": "Zoro SEC [OP06-118] Z04",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥11,500",
-  "price_int": 11500,
-  "prev_price": "¥11,499",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/517d231e-059b-4122-9c72-d68a6ec5e3f0/3720260.jpeg?size=m",
+  "price": "¥11,400",
+  "price_int": 11400,
+  "prev_price": "¥11,500",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b8e85c65-e4de-4039-a6f2-e51d80b2532b/4193712.jpeg?size=m",
   "history": [
-    {
-      "t": 1794303533,
-      "p": 14000
-    },
-    {
-      "t": 1794332206,
-      "p": 14400
-    },
     {
       "t": 1794350215,
       "p": 14499
@@ -104,6 +96,10 @@
     {
       "t": 1796036791,
       "p": 11500
+    },
+    {
+      "t": 1796084311,
+      "p": 11400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Roronoa+Zoro+SEC+%5BOP06-118%5D%28Special+Goods+Set+%222nd+ANNIVERSARY+SET%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
