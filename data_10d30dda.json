@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-01 00:13:40 UTC",
+  "datetime": "2026-12-01 16:29:28 UTC",
   "cid": "10d30dda",
   "name": "Sabo [PRB02-014]",
   "code": "PRB02-014",
   "rarity": "C",
-  "price": "¥25,500",
-  "price_int": 25500,
-  "prev_price": "¥26,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c110f8f4-feda-4bdf-ab96-0a26ec38f66d/5646847.jpeg?size=m",
+  "price": "¥24,500",
+  "price_int": 24500,
+  "prev_price": "¥25,500",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4c4a4b47-bee9-4840-84b8-fb5b32fbfd34/5724069.jpeg?size=m",
   "history": [
-    {
-      "t": 1794112677,
-      "p": 29999
-    },
     {
       "t": 1794390405,
       "p": 29500
@@ -60,6 +56,10 @@
     {
       "t": 1796084163,
       "p": 25500
+    },
+    {
+      "t": 1796143300,
+      "p": 24500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sabo+SR-SPC+%5BPRB02-014%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

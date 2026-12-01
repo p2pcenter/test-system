@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-01 00:13:40 UTC",
+  "datetime": "2026-12-01 16:29:28 UTC",
   "cid": "df360beb",
   "name": "Sugar [OP10-065]",
   "code": "OP10-065",
   "rarity": "C",
-  "price": "¥14,900",
-  "price_int": 14900,
+  "price": "¥15,000",
+  "price_int": 15000,
   "prev_price": "¥14,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2bf85ceb-e9d3-45f7-8b07-2ab84c885198/6913892.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4bc8362c-4ebf-49f3-85a0-c093347129c7/8029610.jpeg?size=m",
   "history": [
     {
       "t": 1794007657,
@@ -28,6 +28,10 @@
     {
       "t": 1795790525,
       "p": 14900
+    },
+    {
+      "t": 1796142843,
+      "p": 15000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-SPC+%5BOP10-065%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-01 00:13:40 UTC",
+  "datetime": "2026-12-01 16:29:28 UTC",
   "cid": "a5e11990",
   "name": "Queen",
   "code": "ST04-005",
   "rarity": "C",
-  "price": "¥17,480",
-  "price_int": 17480,
+  "price": "¥17,400",
+  "price_int": 17400,
   "prev_price": "¥17,480",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9f85b6b8-b8fa-4624-9c5f-d0cea201336d/5978819.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/948ae923-e88b-404c-865f-dcdb103b6119/6249060.jpeg?size=m",
   "history": [
     {
       "t": 1791094867,
@@ -56,6 +56,10 @@
     {
       "t": 1796004027,
       "p": 17480
+    },
+    {
+      "t": 1796143168,
+      "p": 17400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=C-SPC+%5BST04-005&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
