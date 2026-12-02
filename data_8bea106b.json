@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "8bea106b",
   "name": "Uta [OP06-001] U03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥11,100",
-  "price_int": 11100,
-  "prev_price": "¥13,000",
+  "price": "¥10,800",
+  "price_int": 10800,
+  "prev_price": "¥11,100",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/db54864e-8810-403b-a681-7dce155c5822/2889810.jpeg?size=m",
   "history": [
-    {
-      "t": 1794212722,
-      "p": 11800
-    },
     {
       "t": 1794419451,
       "p": 14000
@@ -24,6 +20,10 @@
     {
       "t": 1796142762,
       "p": 11100
+    },
+    {
+      "t": 1796220205,
+      "p": 10800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP06-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

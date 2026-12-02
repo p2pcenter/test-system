@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "5638c4b8",
   "name": "Ener SR-SPC [OP05-100]",
   "code": "OP05-100",
   "rarity": "C",
-  "price": "¥16,999",
-  "price_int": 16999,
-  "prev_price": "¥15,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8dc1dc81-46a1-43c3-a705-8a415efba41f/4975190.jpeg?size=m",
+  "price": "¥18,900",
+  "price_int": 18900,
+  "prev_price": "¥16,999",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9a7b6a5b-0caf-409e-bfcb-fcf4bb2c1fb9/6249060.jpeg?size=m",
   "history": [
-    {
-      "t": 1794363698,
-      "p": 15555
-    },
     {
       "t": 1794418919,
       "p": 17200
@@ -72,6 +68,10 @@
     {
       "t": 1796143399,
       "p": 16999
+    },
+    {
+      "t": 1796220740,
+      "p": 18900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+OP05-100&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "17b5c2f2",
   "name": "Luffy [OP13-118]",
   "code": "OP13-118",
   "rarity": "C",
-  "price": "¥17,499",
-  "price_int": 17499,
-  "prev_price": "¥17,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/90ffbdbf-a39a-47e8-86b4-c1db69da12c7/2729124.jpeg?size=m",
+  "price": "¥16,800",
+  "price_int": 16800,
+  "prev_price": "¥17,499",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0ab89842-19c7-436b-b774-06df2dbcf9b7/5278345.jpeg?size=m",
   "history": [
-    {
-      "t": 1794331909,
-      "p": 20500
-    },
     {
       "t": 1794419532,
       "p": 21000
@@ -116,6 +112,10 @@
     {
       "t": 1796142744,
       "p": 17499
+    },
+    {
+      "t": 1796220443,
+      "p": 16800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-P+%5BOP13-118%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

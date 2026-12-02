@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "e83ce505",
   "name": "Yamato C [ST13-016]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥28,900",
-  "price_int": 28900,
+  "price": "¥27,899",
+  "price_int": 27899,
   "prev_price": "¥28,900",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8c717e62-89f2-4652-9746-b0fddd9c2627/7522591.jpeg?size=m",
   "history": [
@@ -20,6 +20,10 @@
     {
       "t": 1795980909,
       "p": 28900
+    },
+    {
+      "t": 1796220388,
+      "p": 27899
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+C+%5BST13-016%5D+%5BEN%5D%28Promotional+Card+%22Illustration+Box+Vol.1%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

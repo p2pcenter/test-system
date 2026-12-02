@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "097386d7",
   "name": "Yamato P [P-046]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,999",
-  "price_int": 8999,
+  "price": "¥8,888",
+  "price_int": 8888,
   "prev_price": "¥8,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/043a3543-6513-4d5d-aa1d-7db600b6b496/156905.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/01a46e88-4040-47dd-952a-bb1d40bea2a9/5990774.jpeg?size=m",
   "history": [
     {
       "t": 1794363472,
@@ -60,6 +60,10 @@
     {
       "t": 1796084347,
       "p": 8999
+    },
+    {
+      "t": 1796220422,
+      "p": 8888
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=yamato+P+%5BP-046%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

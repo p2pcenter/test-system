@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-01 16:29:28 UTC",
+  "datetime": "2026-12-02 14:01:09 UTC",
   "cid": "86b77780",
   "name": "Kid & Killer [EB01-003]",
   "code": "EB01-003",
   "rarity": "C",
-  "price": "¥9,800",
-  "price_int": 9800,
+  "price": "¥9,000",
+  "price_int": 9000,
   "prev_price": "¥9,800",
   "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/41ef3396-bda7-45d8-b587-2b81fe3d1bed.webp?size=m",
   "history": [
@@ -44,6 +44,10 @@
     {
       "t": 1795952220,
       "p": 9800
+    },
+    {
+      "t": 1796220599,
+      "p": 9000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-SPC+%5BEB01-003%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
