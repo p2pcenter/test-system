@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-02 14:01:09 UTC",
+  "datetime": "2026-12-03 16:45:15 UTC",
   "cid": "49a2ad8f",
   "name": "Uta [ST16-001] U05",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,189",
-  "price_int": 9189,
-  "prev_price": "¥9,190",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/58a256ae-a883-46b1-b539-a4164e003719/4975190.jpeg?size=m",
+  "price": "¥9,000",
+  "price_int": 9000,
+  "prev_price": "¥9,189",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7d4b2dc6-402d-4e50-a8e6-f785330ffec7/8025845.jpeg?size=m",
   "history": [
     {
       "t": 1794112262,
@@ -48,6 +48,10 @@
     {
       "t": 1796220436,
       "p": 9189
+    },
+    {
+      "t": 1796316641,
+      "p": 9000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=ST16-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

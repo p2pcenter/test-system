@@ -1,26 +1,14 @@
 {
-  "datetime": "2026-12-02 14:01:09 UTC",
+  "datetime": "2026-12-03 16:45:15 UTC",
   "cid": "6bf1d1cd",
   "name": "Boa Hancock [P-115] B11",
   "code": "P-115",
   "rarity": "C",
-  "price": "¥7,950",
-  "price_int": 7950,
-  "prev_price": "¥8,000",
+  "price": "¥7,800",
+  "price_int": 7800,
+  "prev_price": "¥7,950",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2e087438-62d0-4529-ae4a-f165f6c0fd35/7356642.jpeg?size=m",
   "history": [
-    {
-      "t": 1794469139,
-      "p": 9800
-    },
-    {
-      "t": 1794501727,
-      "p": 9700
-    },
-    {
-      "t": 1794522916,
-      "p": 9600
-    },
     {
       "t": 1794569202,
       "p": 9500
@@ -100,6 +88,10 @@
     {
       "t": 1796220869,
       "p": 7950
+    },
+    {
+      "t": 1796317058,
+      "p": 7800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+P+%5BP-115%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
