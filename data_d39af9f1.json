@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-04 09:05:42 UTC",
+  "datetime": "2026-12-04 18:14:27 UTC",
   "cid": "d39af9f1",
   "name": "Zoro R-P [OP09-076]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,800",
-  "price_int": 8800,
+  "price": "¥8,499",
+  "price_int": 8499,
   "prev_price": "¥8,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a2d14938-bf19-4c2e-908e-2804718340a3/8271836.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/df671bdf-8e86-45ba-92d4-8d8cbbec6fda/7168068.jpeg?size=m",
   "history": [
     {
       "t": 1794390482,
@@ -44,6 +44,10 @@
     {
       "t": 1796142771,
       "p": 8800
+    },
+    {
+      "t": 1796408732,
+      "p": 8499
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%83%AD%E3%83%AD%E3%83%8E%E3%82%A2%E3%83%BB%E3%82%BE%E3%83%AD+R-P+%5BOP09-076%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
