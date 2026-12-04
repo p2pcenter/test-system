@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-03 16:45:15 UTC",
+  "datetime": "2026-12-04 09:05:42 UTC",
   "cid": "774c579f",
   "name": "Yamato L-P [OP06-022]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,700",
-  "price_int": 8700,
+  "price": "¥7,000",
+  "price_int": 7000,
   "prev_price": "¥8,700",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0951a2fb-7dfa-4d6e-b630-b4fa868c39b1/7356642.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b1fc43e1-6e3f-49e9-a98b-16be6c8400af/38237.jpeg?size=m",
   "history": [
     {
       "t": 1794390216,
@@ -32,6 +32,10 @@
     {
       "t": 1796220493,
       "p": 8700
+    },
+    {
+      "t": 1796375461,
+      "p": 7000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+L-P+%5BOP06-022%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

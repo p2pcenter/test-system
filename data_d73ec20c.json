@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-03 16:45:15 UTC",
+  "datetime": "2026-12-04 09:05:42 UTC",
   "cid": "d73ec20c",
   "name": "Zoro [ST18-004]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥22,000",
-  "price_int": 22000,
-  "prev_price": "¥20,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/44b95fda-4d3a-4e52-ac72-cc6714c89a17/5646191.jpeg?size=m",
+  "price": "¥20,000",
+  "price_int": 20000,
+  "prev_price": "¥22,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/771fd137-4db7-4ff1-b920-f305b5ce5e76/5111196.jpeg?size=m",
   "history": [
     {
       "t": 1794469021,
@@ -88,6 +88,10 @@
     {
       "t": 1796316388,
       "p": 22000
+    },
+    {
+      "t": 1796375916,
+      "p": 20000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BST18-004%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
