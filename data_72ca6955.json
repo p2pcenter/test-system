@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-05 09:31:31 UTC",
+  "datetime": "2026-12-05 18:37:22 UTC",
   "cid": "72ca6955",
   "name": "Sakazuki [OP02-099] A10",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,900",
-  "price_int": 7900,
+  "price": "¥9,480",
+  "price_int": 9480,
   "prev_price": "¥7,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/813d7b0a-4bd3-4ca9-bda3-793bb77a5087/8051510.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c0bbb0e9-5fe7-437d-8884-32d1a0a9633b/1658673.jpeg?size=m",
   "history": [
     {
       "t": 1794595182,
@@ -16,6 +16,10 @@
     {
       "t": 1795733703,
       "p": 7900
+    },
+    {
+      "t": 1796496057,
+      "p": 9480
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sakazuki+SR-P+%5BOP02-099%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
