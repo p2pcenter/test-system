@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-04 18:14:27 UTC",
+  "datetime": "2026-12-05 01:11:37 UTC",
   "cid": "5d5a3235",
   "name": "Buggy (Wanted)",
   "code": "OP09-051",
   "rarity": "R",
-  "price": "¥21,444",
-  "price_int": 21444,
+  "price": "¥21,400",
+  "price_int": 21400,
   "prev_price": "¥21,444",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b8dd5c07-cba5-45c4-9814-833f1a8d9200/7075715.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/e7d4543b-783c-4ac9-aeb6-fc87e192350a.webp?size=m",
   "history": [
     {
       "t": 1794664849,
@@ -48,6 +48,10 @@
     {
       "t": 1796220751,
       "p": 21444
+    },
+    {
+      "t": 1796433284,
+      "p": 21400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-SPC+%5BOP09-051%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

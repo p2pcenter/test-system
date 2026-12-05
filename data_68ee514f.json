@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-04 18:14:27 UTC",
+  "datetime": "2026-12-05 01:11:37 UTC",
   "cid": "68ee514f",
   "name": "Queen [ST04-005] Q02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥10,000",
-  "price_int": 10000,
+  "price": "¥9,999",
+  "price_int": 9999,
   "prev_price": "¥10,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9b381a10-f027-4020-957d-354bc8586a22/6555990.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b351feda-2cbc-44a0-8c1d-f790372a5c42/6294535.jpeg?size=m",
   "history": [
     {
       "t": 1794539381,
@@ -16,6 +16,10 @@
     {
       "t": 1795266516,
       "p": 10000
+    },
+    {
+      "t": 1796433855,
+      "p": 9999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=ST04-005&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
