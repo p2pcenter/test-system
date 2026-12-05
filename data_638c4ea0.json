@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-05 01:11:37 UTC",
+  "datetime": "2026-12-05 09:31:31 UTC",
   "cid": "638c4ea0",
   "name": "Sabo [ST13-008] S08",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,499",
-  "price_int": 9499,
+  "price": "¥8,500",
+  "price_int": 8500,
   "prev_price": "¥9,499",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6620fa67-dcc0-44d4-8041-9c2d1fb6a096/1244335.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/cf16696d-1345-45b4-8fbf-4b17d6ed9bb5/5115059.jpeg?size=m",
   "history": [
     {
       "t": 1794303201,
@@ -24,6 +24,10 @@
     {
       "t": 1796143007,
       "p": 9499
+    },
+    {
+      "t": 1796463248,
+      "p": 8500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=ST13-008&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

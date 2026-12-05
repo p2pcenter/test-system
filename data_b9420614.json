@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-05 01:11:37 UTC",
+  "datetime": "2026-12-05 09:31:31 UTC",
   "cid": "b9420614",
   "name": "Yamato SR-P [EB02-006] Y20",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,700",
-  "price_int": 5700,
+  "price": "¥5,599",
+  "price_int": 5599,
   "prev_price": "¥5,700",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/144aa8d7-6ca0-467d-b3f3-452dd5c6de4c/266661.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/57b12c56-1e84-496b-97f0-e5a580941271/4418054.jpeg?size=m",
   "history": [
     {
       "t": 1794212931,
@@ -48,6 +48,10 @@
     {
       "t": 1796220948,
       "p": 5700
+    },
+    {
+      "t": 1796463670,
+      "p": 5599
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+SR-P+%5BEB02-006%5D%28Extra+Booster+%22Anime+25th+Collection%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
