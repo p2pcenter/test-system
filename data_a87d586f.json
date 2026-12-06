@@ -1,12 +1,12 @@
 {
-  "datetime": "2026-12-05 18:37:22 UTC",
+  "datetime": "2026-12-06 00:45:45 UTC",
   "cid": "a87d586f",
   "name": "Shirahoshi [OP05-082] S41",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥15,980",
-  "price_int": 15980,
-  "prev_price": "¥33,000",
+  "price": "¥13,980",
+  "price_int": 13980,
+  "prev_price": "¥15,980",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/59f3d4d9-c77a-4149-a3ad-c4a8762c9765/3450100.jpeg?size=m",
   "history": [
     {
@@ -16,6 +16,10 @@
     {
       "t": 1796496101,
       "p": 15980
+    },
+    {
+      "t": 1796518464,
+      "p": 13980
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Shirahoshi+R-P+%5BOP05-082%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-05 18:37:22 UTC",
+  "datetime": "2026-12-06 00:45:45 UTC",
   "cid": "d9a5d982",
   "name": "Zoro SR [ST01-013] ",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,400",
-  "price_int": 7400,
+  "price": "¥7,200",
+  "price_int": 7200,
   "prev_price": "¥7,400",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9ccfcf84-7ff0-42f0-8c9a-3af927f01942/7125126.jpeg?size=m",
   "history": [
-    {
-      "t": 1794539439,
-      "p": 8489
-    },
     {
       "t": 1794778731,
       "p": 8450
@@ -72,6 +68,10 @@
     {
       "t": 1796408892,
       "p": 7400
+    },
+    {
+      "t": 1796518423,
+      "p": 7200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Roronoa+Zoro+SR+%5BST01-013%5D+%28Promotion+Card+Set+1%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
