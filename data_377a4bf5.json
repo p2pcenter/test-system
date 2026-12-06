@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-06 08:31:49 UTC",
+  "datetime": "2026-12-06 17:38:57 UTC",
   "cid": "377a4bf5",
   "name": "Uta [OP02-120] U02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,200",
-  "price_int": 9200,
+  "price": "¥9,199",
+  "price_int": 9199,
   "prev_price": "¥9,200",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/258bf195-9411-428f-8061-52a9439938f3/1013947.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/741b0828-b90b-4b1e-9a4a-c412409e4a56/7746341.jpeg?size=m",
   "history": [
     {
       "t": 1794020982,
@@ -24,6 +24,10 @@
     {
       "t": 1796220533,
       "p": 9200
+    },
+    {
+      "t": 1796579061,
+      "p": 9199
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Uta+SEC+%5BOP02-120%5D+%28Premium+Card+Collection+-+Uta+-%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

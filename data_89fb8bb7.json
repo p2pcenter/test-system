@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-06 08:31:49 UTC",
+  "datetime": "2026-12-06 17:38:57 UTC",
   "cid": "89fb8bb7",
   "name": "Ace [OP13-007] A03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,300",
-  "price_int": 5300,
+  "price": "¥5,200",
+  "price_int": 5200,
   "prev_price": "¥5,300",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/7dd5ab0f-9c4b-4154-b551-a667068a8747.webp?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6281e61c-fe11-4af3-97d3-81ad34005d44/7860405.jpeg?size=m",
   "history": [
     {
       "t": 1794761824,
@@ -64,6 +64,10 @@
     {
       "t": 1796375545,
       "p": 5300
+    },
+    {
+      "t": 1796578989,
+      "p": 5200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=op13+007&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

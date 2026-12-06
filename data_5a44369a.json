@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-06 08:31:49 UTC",
+  "datetime": "2026-12-06 17:38:57 UTC",
   "cid": "5a44369a",
   "name": "Yamato C-P [ST13-016]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥16,000",
-  "price_int": 16000,
+  "price": "¥22,000",
+  "price_int": 22000,
   "prev_price": "¥16,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/55faa348-40a8-468b-95ec-8c4c800f588e/5163844.jpeg?size=m",
   "history": [
@@ -16,6 +16,10 @@
     {
       "t": 1795473323,
       "p": 16000
+    },
+    {
+      "t": 1796579127,
+      "p": 22000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=C-P+%5BST13-016%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
