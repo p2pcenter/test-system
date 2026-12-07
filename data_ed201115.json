@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-06 23:54:59 UTC",
+  "datetime": "2026-12-07 06:14:03 UTC",
   "cid": "ed201115",
   "name": "Sabo [OP13-004] S05",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,500",
-  "price_int": 7500,
+  "price": "¥7,300",
+  "price_int": 7300,
   "prev_price": "¥7,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7f0a2209-2895-49f5-a9de-8a1a54993a41/3310083.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2a8d0dfe-6dfa-40b4-a2bd-8abc470d07bc/5372047.jpeg?size=m",
   "history": [
     {
       "t": 1793548646,
@@ -32,6 +32,10 @@
     {
       "t": 1796546470,
       "p": 7500
+    },
+    {
+      "t": 1796624570,
+      "p": 7300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=L-P+%5BOP13-004%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

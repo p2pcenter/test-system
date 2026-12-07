@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-06 23:54:59 UTC",
+  "datetime": "2026-12-07 06:14:03 UTC",
   "cid": "b53797bf",
   "name": "Ace [OP02-013]",
   "code": "OP02-013",
   "rarity": "C",
-  "price": "¥28,000",
-  "price_int": 28000,
+  "price": "¥25,000",
+  "price_int": 25000,
   "prev_price": "¥28,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/35572b13-33c0-4622-99d2-6bb752cc76d3/5062005.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6367865a-a85e-4907-bae5-bdc4b1bb7e89/8463756.jpeg?size=m",
   "history": [
     {
       "t": 1794817760,
@@ -60,6 +60,10 @@
     {
       "t": 1796433860,
       "p": 28000
+    },
+    {
+      "t": 1796624454,
+      "p": 25000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Ace+SR-SPC+%5BOP02-013%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
