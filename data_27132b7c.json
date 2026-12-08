@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-08 06:50:07 UTC",
+  "datetime": "2026-12-08 19:18:09 UTC",
   "cid": "27132b7c",
   "name": "Kaido",
   "code": "ST04-003",
   "rarity": "SR",
-  "price": "¥13,000",
-  "price_int": 13000,
+  "price": "¥12,000",
+  "price_int": 12000,
   "prev_price": "¥13,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/df58d171-fe35-4e9d-b46c-733bae88db3a/1957354.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/02f777aa-7418-4bfa-ba5a-b25789271f3b/8174915.jpeg?size=m",
   "history": [
     {
       "t": 1794855186,
@@ -44,6 +44,10 @@
     {
       "t": 1796496139,
       "p": 13000
+    },
+    {
+      "t": 1796758180,
+      "p": 12000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BST04-003%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

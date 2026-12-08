@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-08 06:50:07 UTC",
+  "datetime": "2026-12-08 19:18:09 UTC",
   "cid": "f6985b78",
   "name": "Luffy [OP09-119] L08",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,850",
-  "price_int": 5850,
+  "price": "¥5,700",
+  "price_int": 5700,
   "prev_price": "¥5,850",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c1ceb31b-5a0c-411a-83bc-f4a90ccc455d/520819.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8c40e260-ea22-44d6-b656-23ef8d7c4135/5472824.jpeg?size=m",
   "history": [
     {
       "t": 1794945003,
@@ -60,6 +60,10 @@
     {
       "t": 1796674558,
       "p": 5850
+    },
+    {
+      "t": 1796758313,
+      "p": 5700
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+sec-p+OP09-119&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
