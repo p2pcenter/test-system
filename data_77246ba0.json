@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-07 20:07:15 UTC",
+  "datetime": "2026-12-08 06:50:07 UTC",
   "cid": "77246ba0",
   "name": "Sabo [OP07-118] S03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,980",
-  "price_int": 5980,
+  "price": "¥5,800",
+  "price_int": 5800,
   "prev_price": "¥5,980",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b1031ee2-e67c-435c-9577-15be5a0e3882/7283356.jpeg?size=m",
   "history": [
@@ -60,6 +60,10 @@
     {
       "t": 1796463583,
       "p": 5980
+    },
+    {
+      "t": 1796713128,
+      "p": 5800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC+%5BOP07-118%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
