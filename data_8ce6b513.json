@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-09 04:13:42 UTC",
+  "datetime": "2026-12-09 18:13:28 UTC",
   "cid": "8ce6b513",
   "name": "Boa Hancock [OP07-038] B04",
   "code": "OP07-038",
   "rarity": "C",
-  "price": "¥15,500",
-  "price_int": 15500,
+  "price": "¥14,999",
+  "price_int": 14999,
   "prev_price": "¥15,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/86be5e1a-a4db-4fd6-a805-6784f2c058d4/458003.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/cf192470-7666-4151-a0e3-10f993ae0b86.webp?size=m",
   "history": [
-    {
-      "t": 1794945119,
-      "p": 16800
-    },
     {
       "t": 1795079541,
       "p": 16000
@@ -116,6 +112,10 @@
     {
       "t": 1796712681,
       "p": 15500
+    },
+    {
+      "t": 1796840638,
+      "p": 14999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+L-P+OP07-038&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

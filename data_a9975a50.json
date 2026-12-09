@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-09 04:13:42 UTC",
+  "datetime": "2026-12-09 18:13:28 UTC",
   "cid": "a9975a50",
   "name": "Sanji [OP09-065] S12",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,400",
-  "price_int": 6400,
+  "price": "¥6,000",
+  "price_int": 6000,
   "prev_price": "¥6,400",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/74a81887-b0b1-4399-ba1c-28af5d1efd90/8161957.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0d421c40-dd52-4ec3-bdf1-9e2142ebd8fc/4412943.jpeg?size=m",
   "history": [
     {
       "t": 1794390516,
@@ -24,6 +24,10 @@
     {
       "t": 1796546601,
       "p": 6400
+    },
+    {
+      "t": 1796840252,
+      "p": 6000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sanji+SR-P+%5BOP09-065%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

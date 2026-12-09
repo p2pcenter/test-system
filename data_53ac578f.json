@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-09 04:13:42 UTC",
+  "datetime": "2026-12-09 18:13:28 UTC",
   "cid": "53ac578f",
   "name": "Luffy [OP09-119]",
   "code": "OP09-119",
   "rarity": "C",
-  "price": "¥28,500",
-  "price_int": 28500,
+  "price": "¥28,999",
+  "price_int": 28999,
   "prev_price": "¥28,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/233746be-c4af-48b0-bb4f-5fdccaf2d189/305105.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a1750c15-a7b3-4ab8-ae65-6c03dbc6b7bd/6696966.jpeg?size=m",
   "history": [
     {
       "t": 1795028978,
@@ -120,6 +120,10 @@
     {
       "t": 1796757782,
       "p": 28500
+    },
+    {
+      "t": 1796840569,
+      "p": 28999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP09-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

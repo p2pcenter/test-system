@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-09 04:13:42 UTC",
+  "datetime": "2026-12-09 18:13:28 UTC",
   "cid": "50257cef",
   "name": "Luffy [OP13-001] L13",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,000",
-  "price_int": 6000,
+  "price": "¥5,999",
+  "price_int": 5999,
   "prev_price": "¥6,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4e3a6f0f-e2e1-4e36-8e2c-838b6a0869d7/7214651.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9a3947dd-9582-4516-8b87-5473210e17a5/3746029.jpeg?size=m",
   "history": [
     {
       "t": 1794817558,
@@ -84,6 +84,10 @@
     {
       "t": 1796757536,
       "p": 6000
+    },
+    {
+      "t": 1796840519,
+      "p": 5999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+l-p+op13-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

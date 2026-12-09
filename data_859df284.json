@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-09 04:13:42 UTC",
+  "datetime": "2026-12-09 18:13:28 UTC",
   "cid": "859df284",
   "name": "Zoro R-P [OP05-067] Z02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,500",
-  "price_int": 8500,
+  "price": "¥8,499",
+  "price_int": 8499,
   "prev_price": "¥8,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2e132952-4bf9-446b-9927-071659e0f26c/4412943.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3eb505e0-b13e-4d9f-a955-168845938cb8/8008029.jpeg?size=m",
   "history": [
     {
       "t": 1794913079,
@@ -24,6 +24,10 @@
     {
       "t": 1796674762,
       "p": 8500
+    },
+    {
+      "t": 1796840626,
+      "p": 8499
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Zorojuro+R-P+%5BOP05-067%5D+%28Booster+Pack+Awakening+of+the+New+Era%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
