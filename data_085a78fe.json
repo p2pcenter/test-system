@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-08 19:18:09 UTC",
+  "datetime": "2026-12-09 04:13:42 UTC",
   "cid": "085a78fe",
   "name": "Vivi [EB03-001] V03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,850",
-  "price_int": 5850,
-  "prev_price": "¥5,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a9401729-8b05-4d0a-8613-22286ed101f3/6893508.jpeg?size=m",
+  "price": "¥5,800",
+  "price_int": 5800,
+  "prev_price": "¥5,850",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/af1d7194-6920-4a5f-a9a7-76a8902d64da/8476683.jpeg?size=m",
   "history": [
     {
       "t": 1794761295,
@@ -76,6 +76,10 @@
     {
       "t": 1796757607,
       "p": 5850
+    },
+    {
+      "t": 1796790347,
+      "p": 5800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=EB03-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

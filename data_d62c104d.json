@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-08 19:18:09 UTC",
+  "datetime": "2026-12-09 04:13:42 UTC",
   "cid": "d62c104d",
   "name": "Vivi [OP04-118] V01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,998",
-  "price_int": 8998,
+  "price": "¥8,500",
+  "price_int": 8500,
   "prev_price": "¥8,998",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/ac35fbce-e45c-4361-a3a9-bfa39bd209a5/2564099.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/99103219-8735-46b4-b3e8-75c10db4bef7/8476683.jpeg?size=m",
   "history": [
     {
       "t": 1794664950,
@@ -40,6 +40,10 @@
     {
       "t": 1796674328,
       "p": 8998
+    },
+    {
+      "t": 1796789646,
+      "p": 8500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP04-118&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
