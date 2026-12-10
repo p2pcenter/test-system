@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-09 18:13:28 UTC",
+  "datetime": "2026-12-10 07:48:20 UTC",
   "cid": "798ffaeb",
   "name": "Law [OP13-031]",
   "code": "OP13-031",
   "rarity": "C",
-  "price": "¥21,300",
-  "price_int": 21300,
-  "prev_price": "¥21,390",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/02eec246-3a6a-4580-8034-a687f6667aef/3746029.jpeg?size=m",
+  "price": "¥21,200",
+  "price_int": 21200,
+  "prev_price": "¥21,300",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/1e32ff1a-06e7-41f8-a477-4354c7a0d986/5772141.jpeg?size=m",
   "history": [
     {
       "t": 1794997963,
@@ -40,6 +40,10 @@
     {
       "t": 1796840804,
       "p": 21300
+    },
+    {
+      "t": 1796889048,
+      "p": 21200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Law+R-SPC+%5BOP13-031%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

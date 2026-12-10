@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-09 18:13:28 UTC",
+  "datetime": "2026-12-10 07:48:20 UTC",
   "cid": "2827e812",
   "name": "Luffy SEC [OP10-118]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,000",
-  "price_int": 6000,
+  "price": "¥5,999",
+  "price_int": 5999,
   "prev_price": "¥6,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0bdc1aac-7e34-48bb-8f79-4d9423db94f5/996451.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8ce97a9a-7e14-44ed-85d6-f24adcae6cfe/8008029.jpeg?size=m",
   "history": [
-    {
-      "t": 1794615059,
-      "p": 4899
-    },
     {
       "t": 1795113583,
       "p": 5200
@@ -52,6 +48,10 @@
     {
       "t": 1796757565,
       "p": 6000
+    },
+    {
+      "t": 1796889271,
+      "p": 5999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey.D.Luffy+SEC+%5BOP10-118%5D%28Booster+Pack+%22Royal+Blood%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
