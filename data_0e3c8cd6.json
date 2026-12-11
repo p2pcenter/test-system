@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-11 01:04:46 UTC",
+  "datetime": "2026-12-11 16:53:03 UTC",
   "cid": "0e3c8cd6",
   "name": "Rob Lucci [OP03-092]",
   "code": "OP03-092",
   "rarity": "C",
-  "price": "¥11,000",
-  "price_int": 11000,
+  "price": "¥10,800",
+  "price_int": 10800,
   "prev_price": "¥11,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4cff3f8d-26e5-4696-a8af-5458a847963d/8174915.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3b068584-943b-4cfb-81e8-aa0a8bfd30ca/8253548.jpeg?size=m",
   "history": [
     {
       "t": 1794569105,
@@ -28,6 +28,10 @@
     {
       "t": 1796757976,
       "p": 11000
+    },
+    {
+      "t": 1797008169,
+      "p": 10800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BOP03-092%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

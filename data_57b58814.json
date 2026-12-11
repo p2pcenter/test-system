@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-11 01:04:46 UTC",
+  "datetime": "2026-12-11 16:53:03 UTC",
   "cid": "57b58814",
   "name": "Shanks [OP09-001] S20",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,200",
-  "price_int": 6200,
+  "price": "¥5,999",
+  "price_int": 5999,
   "prev_price": "¥6,200",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/ab774ca2-75f5-473f-b7f8-1e1c37ed4dcb/6249060.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/186dd6ad-e521-405e-aa0c-39f00f0c1df2/6530322.jpeg?size=m",
   "history": [
     {
       "t": 1795050863,
@@ -60,6 +60,10 @@
     {
       "t": 1796840720,
       "p": 6200
+    },
+    {
+      "t": 1797008107,
+      "p": 5999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP09-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

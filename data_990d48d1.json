@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-11 01:04:46 UTC",
+  "datetime": "2026-12-11 16:53:03 UTC",
   "cid": "990d48d1",
   "name": "Luffy [ST01-012]",
   "code": "ST01-012",
   "rarity": "C",
-  "price": "¥35,499",
-  "price_int": 35499,
+  "price": "¥34,800",
+  "price_int": 34800,
   "prev_price": "¥35,499",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7659078c-f443-4077-a802-02961dac9006/2386909.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/192c27b6-6a7a-4f78-add1-e40947a76bda/7102524.jpeg?size=m",
   "history": [
-    {
-      "t": 1795162201,
-      "p": 36500
-    },
     {
       "t": 1795266079,
       "p": 35500
@@ -84,6 +80,10 @@
     {
       "t": 1796840174,
       "p": 35499
+    },
+    {
+      "t": 1797008182,
+      "p": 34800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BST01-012%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

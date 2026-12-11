@@ -1,22 +1,14 @@
 {
-  "datetime": "2026-12-11 01:04:46 UTC",
+  "datetime": "2026-12-11 16:53:03 UTC",
   "cid": "515429a6",
   "name": "Luffy [OP07-109] L05",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,300",
-  "price_int": 5300,
-  "prev_price": "¥5,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c844e556-2a06-4de4-8726-69fa04f93eac/8497148.jpeg?size=m",
+  "price": "¥5,900",
+  "price_int": 5900,
+  "prev_price": "¥5,300",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/5309dc6b-3ec5-44eb-84d7-b16ece79b810/7959843.jpeg?size=m",
   "history": [
-    {
-      "t": 1795217118,
-      "p": 6850
-    },
-    {
-      "t": 1795234358,
-      "p": 6700
-    },
     {
       "t": 1795265969,
       "p": 6650
@@ -96,6 +88,10 @@
     {
       "t": 1796951769,
       "p": 5300
+    },
+    {
+      "t": 1797008445,
+      "p": 5900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey+D+Luffy+sr-p+op07-109&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
