@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "02d1105e",
   "name": "Luffy [P-041] L34",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,099",
-  "price_int": 4099,
+  "price": "¥3,999",
+  "price_int": 3999,
   "prev_price": "¥4,099",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/d7fc01b3-056f-4ca0-8e80-c547530bbc8c/7746341.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6f7735e1-7e33-461f-8668-6ec726c9e518/7925797.jpeg?size=m",
   "history": [
-    {
-      "t": 1795136164,
-      "p": 4600
-    },
     {
       "t": 1795195036,
       "p": 4500
@@ -100,6 +96,10 @@
     {
       "t": 1796757918,
       "p": 4099
+    },
+    {
+      "t": 1796951095,
+      "p": 3999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey+D+Luffy+%28Gear+5%29+P+%5BP-041%5D+%28Promotion+Card+Seven-Eleven+Collaboration%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

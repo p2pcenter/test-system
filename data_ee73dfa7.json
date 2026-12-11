@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "ee73dfa7",
   "name": "Boa Hancock [OP01-078] B01",
   "code": "OP01-078",
   "rarity": "C",
-  "price": "¥7,900",
-  "price_int": 7900,
+  "price": "¥9,700",
+  "price_int": 9700,
   "prev_price": "¥7,900",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c84f6af9-383b-46cd-bf03-c2198f77fef6/8397178.jpeg?size=m",
   "history": [
@@ -52,6 +52,10 @@
     {
       "t": 1796579423,
       "p": 7900
+    },
+    {
+      "t": 1796951581,
+      "p": 9700
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+SR-P+%5BOP01-078%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

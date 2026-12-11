@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "f344a4bb",
   "name": "Zoro SR-P [EB04-007]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,900",
-  "price_int": 8900,
+  "price": "¥8,800",
+  "price_int": 8800,
   "prev_price": "¥8,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7c721bf4-52fc-4e19-8290-b63c866a3553/3746029.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/adad3a20-04e0-446d-97b5-e6c3b5c087ae/5275477.jpeg?size=m",
   "history": [
-    {
-      "t": 1795113048,
-      "p": 11300
-    },
     {
       "t": 1795194532,
       "p": 10000
@@ -56,6 +52,10 @@
     {
       "t": 1796840733,
       "p": 8900
+    },
+    {
+      "t": 1796951744,
+      "p": 8800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-P+%5BEB04-007%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

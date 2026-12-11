@@ -1,12 +1,12 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "07dd7eb2",
   "name": "Onami [OP06-101]",
   "code": "OP06-101",
   "rarity": "C",
-  "price": "¥45,000",
-  "price_int": 45000,
-  "prev_price": "¥42,000",
+  "price": "¥42,000",
+  "price_int": 42000,
+  "prev_price": "¥45,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/291cfb28-d5a5-4f5d-98e3-bb936843098f/8692020.jpeg?size=m",
   "history": [
     {
@@ -80,6 +80,10 @@
     {
       "t": 1796889648,
       "p": 45000
+    },
+    {
+      "t": 1796951645,
+      "p": 42000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Onami+R-SPC+%5BOP06-101%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

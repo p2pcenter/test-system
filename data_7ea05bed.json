@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "7ea05bed",
   "name": "Mihawk [OP12-030]",
   "code": "OP12-030",
   "rarity": "C",
-  "price": "¥19,000",
-  "price_int": 19000,
-  "prev_price": "¥19,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/f71cee66-44d0-4e64-a94e-c2888eac6e18/5260144.jpeg?size=m",
+  "price": "¥18,500",
+  "price_int": 18500,
+  "prev_price": "¥19,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e1b328d4-ca51-4a97-b3ee-09685f886421/7189914.jpeg?size=m",
   "history": [
-    {
-      "t": 1795113354,
-      "p": 23000
-    },
     {
       "t": 1795216869,
       "p": 22900
@@ -68,6 +64,10 @@
     {
       "t": 1796889357,
       "p": 19000
+    },
+    {
+      "t": 1796951692,
+      "p": 18500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPc++%5BOP12-030%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "c248a543",
   "name": "Yamato",
   "code": "OP01-121",
   "rarity": "SEC",
-  "price": "¥18,800",
-  "price_int": 18800,
+  "price": "¥18,000",
+  "price_int": 18000,
   "prev_price": "¥18,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/f2cccb04-80a4-447d-91f4-b8f259aa43d4/1547884.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/fe401d7b-79f0-461f-9484-102113a79033/5309078.jpeg?size=m",
   "history": [
-    {
-      "t": 1794569054,
-      "p": 20900
-    },
     {
       "t": 1795161887,
       "p": 19800
@@ -56,6 +52,10 @@
     {
       "t": 1796712643,
       "p": 18800
+    },
+    {
+      "t": 1796951567,
+      "p": 18000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP01-121%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

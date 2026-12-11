@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "29de2158",
   "name": "Sabo [OP04-083] S01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,980",
-  "price_int": 6980,
+  "price": "¥6,900",
+  "price_int": 6900,
   "prev_price": "¥6,980",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4a0c081b-8b50-40c4-a23a-6694fbc16104/320179.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/97c704a2-126a-43b5-9007-fd3b83105d0b/8476683.jpeg?size=m",
   "history": [
     {
       "t": 1795050494,
@@ -28,6 +28,10 @@
     {
       "t": 1796546379,
       "p": 6980
+    },
+    {
+      "t": 1796951735,
+      "p": 6900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sabo+SR-P+%5BOP04-083%5D+%28Booster+Pack+The+Kingdom+Of+Conspiracy%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

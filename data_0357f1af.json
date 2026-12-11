@@ -1,22 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "0357f1af",
   "name": "Luffy Taro [ST18-005]",
   "code": "ST18-005",
   "rarity": "C",
-  "price": "¥40,000",
-  "price_int": 40000,
+  "price": "¥38,500",
+  "price_int": 38500,
   "prev_price": "¥40,000",
   "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/9e2fc159-f907-4717-a554-b345e5fb4c3a.webp?size=m",
   "history": [
-    {
-      "t": 1794944965,
-      "p": 49999
-    },
-    {
-      "t": 1795195146,
-      "p": 48888
-    },
     {
       "t": 1795216757,
       "p": 47000
@@ -120,6 +112,10 @@
     {
       "t": 1796840757,
       "p": 40000
+    },
+    {
+      "t": 1796951344,
+      "p": 38500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+Taro+SR-SPC+%5BST18-005%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

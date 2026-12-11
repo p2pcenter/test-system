@@ -1,22 +1,14 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "33696592",
   "name": "Luffy [OP05-119]",
   "code": "OP05-119",
   "rarity": "C",
-  "price": "¥81,000",
-  "price_int": 81000,
-  "prev_price": "¥77,777",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/02e527f8-02d3-461f-a5c2-6135c2b31e5e/5978819.jpeg?size=m",
+  "price": "¥84,000",
+  "price_int": 84000,
+  "prev_price": "¥81,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/561f96d8-6c81-48cd-bf7c-8d68074c7bb6/2455033.jpeg?size=m",
   "history": [
-    {
-      "t": 1795080024,
-      "p": 71999
-    },
-    {
-      "t": 1795162561,
-      "p": 72500
-    },
     {
       "t": 1795194484,
       "p": 71000
@@ -92,6 +84,10 @@
     {
       "t": 1796889367,
       "p": 81000
+    },
+    {
+      "t": 1796951144,
+      "p": 84000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP05-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

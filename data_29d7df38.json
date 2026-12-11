@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-10 07:48:20 UTC",
+  "datetime": "2026-12-11 01:04:46 UTC",
   "cid": "29d7df38",
   "name": "Sanji [PRB01-001] S13",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,800",
-  "price_int": 5800,
+  "price": "¥5,700",
+  "price_int": 5700,
   "prev_price": "¥5,800",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/f3f3df77-220c-4810-8f79-e98d95a7e2dc.webp?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c4ef8b1e-03df-45eb-84e4-97d3b153bf0d/8497148.jpeg?size=m",
   "history": [
     {
       "t": 1794882652,
@@ -80,6 +80,10 @@
     {
       "t": 1796757898,
       "p": 5800
+    },
+    {
+      "t": 1796951664,
+      "p": 5700
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=PRB01-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
