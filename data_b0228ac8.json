@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-11 16:53:03 UTC",
+  "datetime": "2026-12-12 08:34:50 UTC",
   "cid": "b0228ac8",
   "name": "Nami [OP08-106] N03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,480",
-  "price_int": 5480,
-  "prev_price": "¥5,300",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/329d83eb-9404-44a4-af3d-6477aef247e9/7746341.jpeg?size=m",
+  "price": "¥5,400",
+  "price_int": 5400,
+  "prev_price": "¥5,480",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c22dc043-4e5c-4bc0-84fa-6e2e163b1c61/7769174.jpeg?size=m",
   "history": [
-    {
-      "t": 1795265656,
-      "p": 6999
-    },
     {
       "t": 1795291755,
       "p": 6800
@@ -68,6 +64,10 @@
     {
       "t": 1797008561,
       "p": 5480
+    },
+    {
+      "t": 1797064541,
+      "p": 5400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP08-106&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

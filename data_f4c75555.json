@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-11 16:53:03 UTC",
+  "datetime": "2026-12-12 08:34:50 UTC",
   "cid": "f4c75555",
   "name": "Roger [OP13-003] R01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,700",
-  "price_int": 8700,
+  "price": "¥8,699",
+  "price_int": 8699,
   "prev_price": "¥8,700",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a0254626-10fb-4441-9fa8-9611d053a488/6153233.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/91e75f4b-70a9-416c-bc0a-2d01088785d7.webp?size=m",
   "history": [
     {
       "t": 1795266378,
@@ -52,6 +52,10 @@
     {
       "t": 1796840669,
       "p": 8700
+    },
+    {
+      "t": 1797065140,
+      "p": 8699
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP13-003&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-11 16:53:03 UTC",
+  "datetime": "2026-12-12 08:34:50 UTC",
   "cid": "fa579aa2",
   "name": "Shirahoshi [EB01-057] S42",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥11,999",
-  "price_int": 11999,
+  "price": "¥10,000",
+  "price_int": 10000,
   "prev_price": "¥11,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a54ead13-da05-45c7-9714-26e286bddae3/5668231.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/97200b84-4e69-4f0b-905f-ffadccbaa95e/6564221.jpeg?size=m",
   "history": [
     {
       "t": 1795194605,
@@ -16,6 +16,10 @@
     {
       "t": 1795432175,
       "p": 11999
+    },
+    {
+      "t": 1797065154,
+      "p": 10000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Shirahoshi+SR-P+%5BEB01-057%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
