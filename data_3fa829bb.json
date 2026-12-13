@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-12 08:34:50 UTC",
+  "datetime": "2026-12-13 00:52:10 UTC",
   "cid": "3fa829bb",
   "name": "Event [OP11-114] E04",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥11,500",
-  "price_int": 11500,
-  "prev_price": "¥11,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/d7a8ca3f-cd67-4bb6-8348-f9461c235a25/470032.jpeg?size=m",
+  "price": "¥11,400",
+  "price_int": 11400,
+  "prev_price": "¥11,500",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e3df7047-3494-4e92-991a-a79ecc768f6f/5602204.jpeg?size=m",
   "history": [
     {
       "t": 1795265886,
@@ -56,6 +56,10 @@
     {
       "t": 1797065080,
       "p": 11500
+    },
+    {
+      "t": 1797123265,
+      "p": 11400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP11-114&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
