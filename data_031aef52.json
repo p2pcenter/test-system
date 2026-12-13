@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-13 00:52:10 UTC",
+  "datetime": "2026-12-13 14:07:54 UTC",
   "cid": "031aef52",
   "name": "Shirahoshi",
   "code": "EB01-057",
   "rarity": "SR",
-  "price": "¥22,000",
-  "price_int": 22000,
-  "prev_price": "¥21,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/aad981e8-38a0-4564-a7d6-d637f6384830/5646191.jpeg?size=m",
+  "price": "¥21,900",
+  "price_int": 21900,
+  "prev_price": "¥22,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/67414d3f-d3ff-4cce-a4ec-50a1b885b78b/6399616.jpeg?size=m",
   "history": [
-    {
-      "t": 1795361830,
-      "p": 18399
-    },
     {
       "t": 1795400404,
       "p": 17999
@@ -76,6 +72,10 @@
     {
       "t": 1797123649,
       "p": 22000
+    },
+    {
+      "t": 1797171055,
+      "p": 21900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BEB01-057%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

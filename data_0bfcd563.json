@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-13 00:52:10 UTC",
+  "datetime": "2026-12-13 14:07:54 UTC",
   "cid": "0bfcd563",
   "name": "Zoro R [EB02-019]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,300",
-  "price_int": 7300,
+  "price": "¥6,900",
+  "price_int": 6900,
   "prev_price": "¥7,300",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/85702127-103a-4a5a-af5d-e64807f577c6/7356642.jpeg?size=m",
   "history": [
@@ -64,6 +64,10 @@
     {
       "t": 1797064722,
       "p": 7300
+    },
+    {
+      "t": 1797171576,
+      "p": 6900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R+%5BEB02-019%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

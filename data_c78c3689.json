@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-13 00:52:10 UTC",
+  "datetime": "2026-12-13 14:07:54 UTC",
   "cid": "c78c3689",
   "name": "Luffy [ST29-001] L31",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,099",
-  "price_int": 4099,
+  "price": "¥4,080",
+  "price_int": 4080,
   "prev_price": "¥4,099",
   "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/eacb0486-4bec-431e-a9b2-6682be5caea8.webp?size=m",
   "history": [
@@ -36,6 +36,10 @@
     {
       "t": 1797008632,
       "p": 4099
+    },
+    {
+      "t": 1797170959,
+      "p": 4080
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey.D.Luffy+L+ST29-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
