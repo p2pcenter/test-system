@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-14 05:13:00 UTC",
+  "datetime": "2026-12-14 23:07:54 UTC",
   "cid": "28410528",
   "name": "Luffy [P-001] L32 ",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,500",
-  "price_int": 5500,
+  "price": "¥5,499",
+  "price_int": 5499,
   "prev_price": "¥5,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3bc4928a-8dbb-47ba-a6c1-bfd58f143708/4612339.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4848fb7b-90d8-413a-8a58-d5ef723a27c6/7774745.jpeg?size=m",
   "history": [
-    {
-      "t": 1795195171,
-      "p": 5500
-    },
     {
       "t": 1795502748,
       "p": 5000
@@ -56,6 +52,10 @@
     {
       "t": 1796840799,
       "p": 5500
+    },
+    {
+      "t": 1797290309,
+      "p": 5499
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey.D.Luffy+p-p+P-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-14 05:13:00 UTC",
+  "datetime": "2026-12-14 23:07:54 UTC",
   "cid": "da7615fc",
   "name": "Tashigi",
   "code": "ST06-006",
   "rarity": "C",
-  "price": "¥14,000",
-  "price_int": 14000,
-  "prev_price": "¥11,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0c4e135e-19ef-4536-b880-0e4ab14342bd/8769980.jpeg?size=m",
+  "price": "¥17,999",
+  "price_int": 17999,
+  "prev_price": "¥14,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0bd0a272-dbca-4110-865a-dd897ccca032/8436206.jpeg?size=m",
   "history": [
     {
       "t": 1795431850,
@@ -40,6 +40,10 @@
     {
       "t": 1797225400,
       "p": 14000
+    },
+    {
+      "t": 1797289745,
+      "p": 17999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%81%9F%E3%81%97%E3%81%8E+C-SPC&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

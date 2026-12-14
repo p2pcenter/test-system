@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-14 05:13:00 UTC",
+  "datetime": "2026-12-14 23:07:54 UTC",
   "cid": "cbd43c23",
   "name": "Bonney [ST02-007]",
   "code": "ST02-007",
   "rarity": "C",
-  "price": "¥20,000",
-  "price_int": 20000,
+  "price": "¥20,600",
+  "price_int": 20600,
   "prev_price": "¥20,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3f7b1bd1-ccef-444a-8a54-78f8e34667a4/5194133.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/db51df98-6801-41ca-843f-b9641df69489/237304.jpeg?size=m",
   "history": [
     {
       "t": 1795266052,
@@ -56,6 +56,10 @@
     {
       "t": 1796579428,
       "p": 20000
+    },
+    {
+      "t": 1797290073,
+      "p": 20600
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=C-SPC+%5BST02-007%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
