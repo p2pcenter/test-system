@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-13 14:07:54 UTC",
+  "datetime": "2026-12-14 05:13:00 UTC",
   "cid": "93a8d4cc",
   "name": "DON Egghead D04",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,800",
-  "price_int": 5800,
+  "price": "¥5,500",
+  "price_int": 5500,
   "prev_price": "¥5,800",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c8ffca05-5e55-4fe2-8c50-8afd4ec87856/6249060.jpeg?size=m",
   "history": [
@@ -32,6 +32,10 @@
     {
       "t": 1796220635,
       "p": 5800
+    },
+    {
+      "t": 1797225579,
+      "p": 5500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=DON%21%21+Card+%3A+Egghead+Super+Parallel&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

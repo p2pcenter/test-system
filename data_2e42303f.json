@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-13 14:07:54 UTC",
+  "datetime": "2026-12-14 05:13:00 UTC",
   "cid": "2e42303f",
   "name": "Donquixote Rocinante",
   "code": "OP04-119",
   "rarity": "SEC",
-  "price": "¥11,400",
-  "price_int": 11400,
+  "price": "¥11,100",
+  "price_int": 11100,
   "prev_price": "¥11,400",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/1cc7a441-7ef8-4cf2-8871-98be80e3f33c/4411778.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/85d25cd4-8f6e-4a2b-a4c8-d707af601d4e/4135305.jpeg?size=m",
   "history": [
     {
       "t": 1795361670,
@@ -40,6 +40,10 @@
     {
       "t": 1797008837,
       "p": 11400
+    },
+    {
+      "t": 1797225194,
+      "p": 11100
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP04-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

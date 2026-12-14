@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-13 14:07:54 UTC",
+  "datetime": "2026-12-14 05:13:00 UTC",
   "cid": "13f0454d",
   "name": "Sabo [OP13-120]",
   "code": "OP13-120",
   "rarity": "C",
-  "price": "¥8,200",
-  "price_int": 8200,
+  "price": "¥8,300",
+  "price_int": 8300,
   "prev_price": "¥8,200",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7f8ae094-7c00-4469-915d-9576a11f9aef/8275356.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/67201ba5-15c6-4f97-a75c-071cd2436cdb/4405006.jpeg?size=m",
   "history": [
     {
       "t": 1795113222,
@@ -72,6 +72,10 @@
     {
       "t": 1797123835,
       "p": 8200
+    },
+    {
+      "t": 1797225498,
+      "p": 8300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sabo+SEC-P+%5BOP13-120%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
