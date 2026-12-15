@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-14 23:07:54 UTC",
+  "datetime": "2026-12-15 16:55:46 UTC",
   "cid": "47043153",
   "name": "Pudding [OP03-112]",
   "code": "OP03-112",
   "rarity": "C",
-  "price": "¥20,000",
-  "price_int": 20000,
-  "prev_price": "¥20,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4bd4b3ff-2a23-4a9b-a28d-bb57eaf83a56/8791054.jpeg?size=m",
+  "price": "¥19,000",
+  "price_int": 19000,
+  "prev_price": "¥20,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/bdf4318b-35bf-450b-bb0b-777938e8972c/6113000.jpeg?size=m",
   "history": [
     {
       "t": 1795502746,
@@ -52,6 +52,10 @@
     {
       "t": 1797290447,
       "p": 20000
+    },
+    {
+      "t": 1797354165,
+      "p": 19000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Pudding+R-SPC+%5BOP03-112%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
