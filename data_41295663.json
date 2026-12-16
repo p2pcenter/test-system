@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-16 07:52:15 UTC",
+  "datetime": "2026-12-16 18:39:17 UTC",
   "cid": "41295663",
   "name": "Boa Hancock P [P-066]",
   "code": "P-066",
   "rarity": "C",
-  "price": "¥7,400",
-  "price_int": 7400,
-  "prev_price": "¥7,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0c0ab1cc-a437-40c0-a465-cd8b70b6b961/410742.jpeg?size=m",
+  "price": "¥7,200",
+  "price_int": 7200,
+  "prev_price": "¥7,400",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/5ce49395-1b85-4ed8-be2b-22725a87875b/557798.jpeg?size=m",
   "history": [
     {
       "t": 1795609314,
@@ -56,6 +56,10 @@
     {
       "t": 1797407991,
       "p": 7400
+    },
+    {
+      "t": 1797446938,
+      "p": 7200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+P+%5BP-066%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
