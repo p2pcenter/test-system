@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-15 16:55:46 UTC",
+  "datetime": "2026-12-16 07:52:15 UTC",
   "cid": "8974704c",
   "name": "Boa Hancock [OP02-059] B03",
   "code": "OP02-059",
   "rarity": "C",
-  "price": "¥5,200",
-  "price_int": 5200,
+  "price": "¥5,100",
+  "price_int": 5100,
   "prev_price": "¥5,200",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/6372f079-84c6-45cb-a645-f1526bcb9ed2.webp?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c8b9227e-37a6-411c-a5b8-ff9e45360d0b/410742.jpeg?size=m",
   "history": [
     {
       "t": 1795609000,
@@ -92,6 +92,10 @@
     {
       "t": 1797290058,
       "p": 5200
+    },
+    {
+      "t": 1797407918,
+      "p": 5100
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+UC-P+%5BOP02-059%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

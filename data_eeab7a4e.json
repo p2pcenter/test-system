@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-15 16:55:46 UTC",
+  "datetime": "2026-12-16 07:52:15 UTC",
   "cid": "eeab7a4e",
   "name": "Perona [OP12-034] P04",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥18,000",
-  "price_int": 18000,
+  "price": "¥17,000",
+  "price_int": 17000,
   "prev_price": "¥18,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/60707bf4-5fa4-498e-9358-6a1af29719c7/8351874.jpeg?size=m",
   "history": [
@@ -28,6 +28,10 @@
     {
       "t": 1797171364,
       "p": 18000
+    },
+    {
+      "t": 1797407616,
+      "p": 17000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Perona+SR-P+%5BOP12-034%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
