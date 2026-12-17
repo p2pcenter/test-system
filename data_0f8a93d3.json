@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-17 18:53:20 UTC",
+  "datetime": "2026-12-17 22:39:46 UTC",
   "cid": "0f8a93d3",
   "name": "Boa Hancock [OP07-051]",
   "code": "OP07-051",
   "rarity": "C",
-  "price": "¥53,499",
-  "price_int": 53499,
+  "price": "¥52,999",
+  "price_int": 52999,
   "prev_price": "¥53,499",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/62d9934c-cab1-4fba-a576-6fec648753cc/8549684.jpeg?size=m",
   "history": [
@@ -56,6 +56,10 @@
     {
       "t": 1797516179,
       "p": 53499
+    },
+    {
+      "t": 1797547289,
+      "p": 52999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+SR-SPC+%5BOP07-051%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
