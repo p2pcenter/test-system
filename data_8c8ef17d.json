@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-17 13:58:53 UTC",
+  "datetime": "2026-12-17 18:53:20 UTC",
   "cid": "8c8ef17d",
   "name": "Zoro R-P [PRB02-006]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,000",
-  "price_int": 6000,
+  "price": "¥8,599",
+  "price_int": 8599,
   "prev_price": "¥6,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4b1e4ab0-a689-4698-975f-5e5ef0fd5b4e/4412943.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3e5a683d-b262-4b03-8dfe-958d13192d57/2673992.jpeg?size=m",
   "history": [
-    {
-      "t": 1795665402,
-      "p": 8900
-    },
     {
       "t": 1795791145,
       "p": 8599
@@ -40,6 +36,10 @@
     {
       "t": 1797353953,
       "p": 6000
+    },
+    {
+      "t": 1797533641,
+      "p": 8599
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-P+%5BPRB02-006%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
