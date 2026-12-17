@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-17 00:44:01 UTC",
+  "datetime": "2026-12-17 06:52:37 UTC",
   "cid": "916d727a",
   "name": "Law [OP14-009] T03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,500",
-  "price_int": 5500,
+  "price": "¥5,000",
+  "price_int": 5000,
   "prev_price": "¥5,500",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9c89cb28-0709-4ae7-85d5-233d83001ccb/4412943.jpeg?size=m",
   "history": [
@@ -20,6 +20,10 @@
     {
       "t": 1796674476,
       "p": 5500
+    },
+    {
+      "t": 1797490539,
+      "p": 5000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP14-009&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

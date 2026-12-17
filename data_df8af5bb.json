@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-17 00:44:01 UTC",
+  "datetime": "2026-12-17 06:52:37 UTC",
   "cid": "df8af5bb",
   "name": "Luffy L-P OP05-060",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥10,400",
-  "price_int": 10400,
+  "price": "¥10,300",
+  "price_int": 10300,
   "prev_price": "¥10,400",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8a74413b-f144-4fb9-b2e1-640b4d6a8728/5503460.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/75525843-1618-4b83-b4a8-887b524c1e44/7959843.jpeg?size=m",
   "history": [
-    {
-      "t": 1795665911,
-      "p": 10900
-    },
     {
       "t": 1795754842,
       "p": 10300
@@ -96,6 +92,10 @@
     {
       "t": 1797446994,
       "p": 10400
+    },
+    {
+      "t": 1797490942,
+      "p": 10300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+L-P+OP05-060&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

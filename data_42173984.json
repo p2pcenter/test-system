@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-17 00:44:01 UTC",
+  "datetime": "2026-12-17 06:52:37 UTC",
   "cid": "42173984",
   "name": "Luffy [OP05-119] L03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,500",
-  "price_int": 8500,
+  "price": "¥8,000",
+  "price_int": 8000,
   "prev_price": "¥8,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/12f46983-80ee-4fcd-87ef-07fd295f2b79/5769671.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/ed931244-328f-44bf-99f0-fa80e1da2bfc.webp?size=m",
   "history": [
-    {
-      "t": 1795644312,
-      "p": 7999
-    },
     {
       "t": 1795755292,
       "p": 7799
@@ -92,6 +88,10 @@
     {
       "t": 1797289821,
       "p": 8500
+    },
+    {
+      "t": 1797490457,
+      "p": 8000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+SEC-P+OP05-119&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
