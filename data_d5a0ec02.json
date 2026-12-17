@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-17 06:52:37 UTC",
+  "datetime": "2026-12-17 13:58:53 UTC",
   "cid": "d5a0ec02",
   "name": "Robin [OP09-062] N10",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,000",
-  "price_int": 7000,
+  "price": "¥6,999",
+  "price_int": 6999,
   "prev_price": "¥7,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/42d52223-8b6b-4b02-82ee-afbb398f581c/7503635.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/15df5bec-c84e-48a5-b54b-82e086e0aeb1/6696966.png?size=m",
   "history": [
     {
       "t": 1795644140,
@@ -48,6 +48,10 @@
     {
       "t": 1797354103,
       "p": 7000
+    },
+    {
+      "t": 1797516514,
+      "p": 6999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP09-062&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
