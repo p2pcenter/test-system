@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-18 14:40:12 UTC",
+  "datetime": "2026-12-18 19:28:51 UTC",
   "cid": "05d14be6",
   "name": "Portgas D. Ace [OP13-119]",
   "code": "OP13-119",
   "rarity": "C",
-  "price": "¥7,999",
-  "price_int": 7999,
+  "price": "¥7,600",
+  "price_int": 7600,
   "prev_price": "¥7,999",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8eb9b97e-b394-40d8-b841-c3eeb9cf528d/5372047.jpeg?size=m",
   "history": [
@@ -84,6 +84,10 @@
     {
       "t": 1797353863,
       "p": 7999
+    },
+    {
+      "t": 1797622891,
+      "p": 7600
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-P+%5BOP13-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

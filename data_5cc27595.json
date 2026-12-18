@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-18 14:40:12 UTC",
+  "datetime": "2026-12-18 19:28:51 UTC",
   "cid": "5cc27595",
   "name": "Zoro [OP09-076]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥15,500",
-  "price_int": 15500,
+  "price": "¥15,000",
+  "price_int": 15000,
   "prev_price": "¥15,500",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8bc6291b-2f83-4e7f-b499-6957de66bba2/5084508.jpeg?size=m",
   "history": [
@@ -56,6 +56,10 @@
     {
       "t": 1797408110,
       "p": 15500
+    },
+    {
+      "t": 1797622803,
+      "p": 15000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%83%AD%E3%83%AD%E3%83%8E%E3%82%A2%E3%83%BB%E3%82%BE%E3%83%AD+C+%5BOP09-076%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

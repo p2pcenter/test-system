@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-18 14:40:12 UTC",
+  "datetime": "2026-12-18 19:28:51 UTC",
   "cid": "21ec85d3",
   "name": "Ace [OP07-119] A01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,300",
-  "price_int": 8300,
+  "price": "¥8,200",
+  "price_int": 8200,
   "prev_price": "¥8,300",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3afa013f-3855-48c5-a45f-3bc741a2fcee/4439880.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/069185ef-6a29-477c-bdb3-99cc5115511e/7377702.jpeg?size=m",
   "history": [
     {
       "t": 1795733335,
@@ -56,6 +56,10 @@
     {
       "t": 1797516569,
       "p": 8300
+    },
+    {
+      "t": 1797622557,
+      "p": 8200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Portgas+D+Ace+SEC-P+%5BOP07-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
