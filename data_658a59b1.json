@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-18 07:46:48 UTC",
+  "datetime": "2026-12-18 14:40:12 UTC",
   "cid": "658a59b1",
   "name": "Edward Newgate [ST15-002]",
   "code": "ST15-002",
   "rarity": "C",
-  "price": "¥21,500",
-  "price_int": 21500,
+  "price": "¥21,998",
+  "price_int": 21998,
   "prev_price": "¥21,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3d929bb5-342f-4af7-ac8f-fbe29d7b3a33/7902584.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/d2f8bcd4-3d5b-4df4-a34a-80ef7069cd68/4975190.jpeg?size=m",
   "history": [
     {
       "t": 1795790610,
@@ -44,6 +44,10 @@
     {
       "t": 1797490808,
       "p": 21500
+    },
+    {
+      "t": 1797605462,
+      "p": 21998
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Edward+Newgate+SR-SPC%3A+Full+Art+%5BST15-002%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

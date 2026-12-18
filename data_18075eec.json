@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-18 07:46:48 UTC",
+  "datetime": "2026-12-18 14:40:12 UTC",
   "cid": "18075eec",
   "name": "Yamato SR-P [OP04-112] ",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,000",
-  "price_int": 6000,
+  "price": "¥8,000",
+  "price_int": 8000,
   "prev_price": "¥6,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/1ffe3edd-c097-4aaa-afb8-6ed420b875b4/114527.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/547ebc4d-0472-4af2-968d-55397fa9be91/6048092.jpeg?size=m",
   "history": [
     {
       "t": 1795700296,
@@ -16,6 +16,10 @@
     {
       "t": 1795952105,
       "p": 6000
+    },
+    {
+      "t": 1797605113,
+      "p": 8000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+SR-P+%5BOP04-112%5D+%28Booster+Pack+The+Kingdom+Of+Conspiracy%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
