@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-17 22:39:46 UTC",
+  "datetime": "2026-12-18 01:56:05 UTC",
   "cid": "279c1196",
   "name": "Event [OP10-019] E02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥10,999",
-  "price_int": 10999,
+  "price": "¥10,998",
+  "price_int": 10998,
   "prev_price": "¥10,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/f2285651-b43d-4ed7-91b8-896a6dc66827/5425331.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/67792336-521e-43c2-9bce-06cdfdc76a8a/4975190.jpeg?size=m",
   "history": [
     {
       "t": 1795733342,
@@ -28,6 +28,10 @@
     {
       "t": 1797491053,
       "p": 10999
+    },
+    {
+      "t": 1797559286,
+      "p": 10998
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Divine+departur+R-P+%5BOP10-019%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
