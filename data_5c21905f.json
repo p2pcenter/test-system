@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-19 13:51:00 UTC",
+  "datetime": "2026-12-19 18:06:20 UTC",
   "cid": "5c21905f",
   "name": "Luffy [OP04-090] L01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,000",
-  "price_int": 7000,
-  "prev_price": "¥7,200",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9f40e4df-3339-4009-adf9-a36cb9fadafb/4412943.jpeg?size=m",
+  "price": "¥6,999",
+  "price_int": 6999,
+  "prev_price": "¥7,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/29197ba8-3295-4aa7-a1d2-8e847cd5a00b/4502337.jpeg?size=m",
   "history": [
     {
       "t": 1795644319,
@@ -48,6 +48,10 @@
     {
       "t": 1797688430,
       "p": 7000
+    },
+    {
+      "t": 1797704331,
+      "p": 6999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=luffy+sr-p+OP04-090&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
