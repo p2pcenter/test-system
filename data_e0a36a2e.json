@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-19 01:58:45 UTC",
+  "datetime": "2026-12-19 07:40:20 UTC",
   "cid": "e0a36a2e",
   "name": "Yamato SR [OP04-112]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥17,800",
-  "price_int": 17800,
+  "price": "¥17,500",
+  "price_int": 17500,
   "prev_price": "¥17,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/114a47ba-21b5-4e9e-a519-cbdf5be068bb/7896854.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e2898acd-0a2f-4b69-b2a6-cd5bc637163c/8463756.png?size=m",
   "history": [
     {
       "t": 1795874382,
@@ -68,6 +68,10 @@
     {
       "t": 1797605573,
       "p": 17800
+    },
+    {
+      "t": 1797666825,
+      "p": 17500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+SR+%5BOP04-112%5D+%28Flagship+Battle+Top+8+Souvenirs%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-19 01:58:45 UTC",
+  "datetime": "2026-12-19 07:40:20 UTC",
   "cid": "e5993ca1",
   "name": "Rebecca [OP04-039] R30",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,280",
-  "price_int": 8280,
+  "price": "¥7,980",
+  "price_int": 7980,
   "prev_price": "¥8,280",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3264d055-197e-4789-b5e3-cdfc6839db66/6349493.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/52688ff3-6f00-4125-ad14-0794154be5cc/7102524.jpeg?size=m",
   "history": [
     {
       "t": 1795901518,
@@ -52,6 +52,10 @@
     {
       "t": 1797580522,
       "p": 8280
+    },
+    {
+      "t": 1797666051,
+      "p": 7980
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Rebecca+L-P+%5BOP04-039%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
