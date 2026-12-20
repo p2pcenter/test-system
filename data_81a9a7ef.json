@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-20 00:28:46 UTC",
+  "datetime": "2026-12-20 05:31:18 UTC",
   "cid": "81a9a7ef",
   "name": "Sabo (Wanted)",
   "code": "OP13-120",
   "rarity": "SEC",
-  "price": "¥19,900",
-  "price_int": 19900,
+  "price": "¥19,000",
+  "price_int": 19000,
   "prev_price": "¥19,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3531570e-fd70-4f19-8afd-6788edee6ca8/6808339.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/ddc7cc0e-6d90-4bd3-b560-6507e6b8162d/6808339.jpeg?size=m",
   "history": [
     {
       "t": 1795952176,
@@ -60,6 +60,10 @@
     {
       "t": 1797534378,
       "p": 19900
+    },
+    {
+      "t": 1797744827,
+      "p": 19000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP13-120%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
