@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-20 16:49:43 UTC",
+  "datetime": "2026-12-20 20:27:06 UTC",
   "cid": "72a7a764",
   "name": "Ace [OP07-119] A02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,449",
-  "price_int": 5449,
+  "price": "¥5,350",
+  "price_int": 5350,
   "prev_price": "¥5,449",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/232f9e33-4cfc-491e-99ff-5b8b1e1f17bd/8296667.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b32b1830-b02c-4ff5-9da3-8b070c98daa7/8010687.jpeg?size=m",
   "history": [
     {
       "t": 1796036916,
@@ -36,6 +36,10 @@
     {
       "t": 1797407678,
       "p": 5449
+    },
+    {
+      "t": 1797798476,
+      "p": 5350
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Portgas+D+Ace+SEC+%5BOP07-119%5D+%28Booster+Pack+500+Yeas+in+the+Future%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
