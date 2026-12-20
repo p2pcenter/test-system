@@ -1,12 +1,12 @@
 {
-  "datetime": "2026-12-20 11:38:29 UTC",
+  "datetime": "2026-12-20 16:49:43 UTC",
   "cid": "89518ac6",
   "name": "Uta [OP02-120]",
   "code": "OP02-120",
   "rarity": "C",
-  "price": "¥21,500",
-  "price_int": 21500,
-  "prev_price": "¥22,000",
+  "price": "¥21,000",
+  "price_int": 21000,
+  "prev_price": "¥21,500",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/222f1832-1136-4ecf-8dab-fe0cdba9cc49/8266355.jpeg?size=m",
   "history": [
     {
@@ -72,6 +72,10 @@
     {
       "t": 1797766876,
       "p": 21500
+    },
+    {
+      "t": 1797785986,
+      "p": 21000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Uta+SEC-SPC+%5BOP02-120%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

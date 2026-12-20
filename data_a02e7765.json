@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-20 11:38:29 UTC",
+  "datetime": "2026-12-20 16:49:43 UTC",
   "cid": "a02e7765",
   "name": "Zoro P [P-045]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,500",
-  "price_int": 4500,
+  "price": "¥4,300",
+  "price_int": 4300,
   "prev_price": "¥4,500",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b90e876a-b74d-4f09-898d-92d703d80323/520819.jpeg?size=m",
   "history": [
@@ -40,6 +40,10 @@
     {
       "t": 1797622886,
       "p": 4500
+    },
+    {
+      "t": 1797785831,
+      "p": 4300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Roronoa+Zoro+P+%5BP-045%5D+%28Meetup+Souvenir%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
