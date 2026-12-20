@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-20 05:31:18 UTC",
+  "datetime": "2026-12-20 11:38:29 UTC",
   "cid": "86d99c78",
   "name": "Boa Hancock C [ST03-013] B08",
   "code": "ST03-013",
   "rarity": "C",
-  "price": "¥9,900",
-  "price_int": 9900,
+  "price": "¥9,000",
+  "price_int": 9000,
   "prev_price": "¥9,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0eacda9a-1f6a-4a09-835a-a91fa9e9ecd0/4959519.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/37078002-1de5-4a7f-a34a-a0602fa5ac8b/8427647.jpeg?size=m",
   "history": [
     {
       "t": 1795842197,
@@ -36,6 +36,10 @@
     {
       "t": 1797703820,
       "p": 9900
+    },
+    {
+      "t": 1797767325,
+      "p": 9000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+C%3A+Full+Art+%5BST03-013%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

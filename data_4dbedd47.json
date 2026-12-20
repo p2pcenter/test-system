@@ -1,21 +1,21 @@
 {
-  "datetime": "2026-12-20 05:31:18 UTC",
+  "datetime": "2026-12-20 11:38:29 UTC",
   "cid": "4dbedd47",
   "name": "Yamato SR-P [OP13-054]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥15,000",
-  "price_int": 15000,
+  "price": "¥14,999",
+  "price_int": 14999,
   "prev_price": "¥15,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a222fde0-421c-488e-9a85-d2d7e27adbda/945756.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/612290be-26c3-4254-8404-da8cd5e53d46/8337625.jpeg?size=m",
   "history": [
-    {
-      "t": 1793548182,
-      "p": 15500
-    },
     {
       "t": 1793775118,
       "p": 15000
+    },
+    {
+      "t": 1797767023,
+      "p": 14999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+SR-P+%5BOP13-054%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

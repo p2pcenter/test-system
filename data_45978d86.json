@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-20 05:31:18 UTC",
+  "datetime": "2026-12-20 11:38:29 UTC",
   "cid": "45978d86",
   "name": "Shanks [OP09-004]",
   "code": "OP09-004",
   "rarity": "C",
-  "price": "¥33,000",
-  "price_int": 33000,
+  "price": "¥33,800",
+  "price_int": 33800,
   "prev_price": "¥33,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b28fdbcf-6845-43d6-80c4-22661f2df0ca/8599374.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/929a2f6f-a407-40cf-8606-1f1eeab4ac22/8599374.jpeg?size=m",
   "history": [
     {
       "t": 1795821940,
@@ -84,6 +84,10 @@
     {
       "t": 1797727071,
       "p": 33000
+    },
+    {
+      "t": 1797767435,
+      "p": 33800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BOP09-004%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

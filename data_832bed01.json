@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-20 05:31:18 UTC",
+  "datetime": "2026-12-20 11:38:29 UTC",
   "cid": "832bed01",
   "name": "Tashigi [OP12-031] T10",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,500",
-  "price_int": 9500,
+  "price": "¥8,000",
+  "price_int": 8000,
   "prev_price": "¥9,500",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/1ddabd04-1844-440b-b12c-744d0d6f2bf9.webp?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0384f890-f7f3-4b3e-a188-fcb132eae8b0/156905.jpeg?size=m",
   "history": [
     {
       "t": 1794761986,
@@ -60,6 +60,10 @@
     {
       "t": 1797622561,
       "p": 9500
+    },
+    {
+      "t": 1797767266,
+      "p": 8000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP12-031&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
