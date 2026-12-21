@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-20 23:46:13 UTC",
+  "datetime": "2026-12-21 03:57:40 UTC",
   "cid": "3020448a",
   "name": "Vivi [EB03-024]",
   "code": "EB03-024",
   "rarity": "C",
-  "price": "¥35,000",
-  "price_int": 35000,
+  "price": "¥34,500",
+  "price_int": 34500,
   "prev_price": "¥35,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/63d08592-3541-4afc-b110-3ef4ac6b0649/2403290.jpeg?size=m",
   "history": [
-    {
-      "t": 1796036794,
-      "p": 38800
-    },
     {
       "t": 1796084223,
       "p": 36800
@@ -76,6 +72,10 @@
     {
       "t": 1797786180,
       "p": 35000
+    },
+    {
+      "t": 1797825545,
+      "p": 34500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Vivi+SR-SPC+%5BEB03-024%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
