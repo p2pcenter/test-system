@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-21 11:37:06 UTC",
+  "datetime": "2026-12-21 20:47:48 UTC",
   "cid": "e9d66045",
   "name": "Luffy [P-041] L33",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥3,500",
-  "price_int": 3500,
-  "prev_price": "¥3,699",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/4f4c93ef-5622-415d-ab58-cd4a240cbf82.webp?size=m",
+  "price": "¥3,699",
+  "price_int": 3699,
+  "prev_price": "¥3,500",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/648abb6b-bdf4-4834-9c26-ad4905aeb66d/7925797.jpeg?size=m",
   "history": [
     {
       "t": 1795920895,
@@ -64,6 +64,10 @@
     {
       "t": 1797853650,
       "p": 3500
+    },
+    {
+      "t": 1797886750,
+      "p": 3699
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey.D.Luffy+P+%5BP-041%5D%28Start+Deck+%22Purple+Monkey.D.Luffy%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
