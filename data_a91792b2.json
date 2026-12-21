@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-21 03:57:40 UTC",
+  "datetime": "2026-12-21 11:37:06 UTC",
   "cid": "a91792b2",
   "name": "Zoro [OP01-001] ",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,400",
-  "price_int": 5400,
+  "price": "¥5,350",
+  "price_int": 5350,
   "prev_price": "¥5,400",
   "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/47f9c354-ac29-47a8-8407-c091e7b16cdc.webp?size=m",
   "history": [
@@ -136,6 +136,10 @@
     {
       "t": 1797799244,
       "p": 5400
+    },
+    {
+      "t": 1797853576,
+      "p": 5350
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%83%AD%E3%83%AD%E3%83%8E%E3%82%A2%E3%83%BB%E3%82%BE%E3%83%AD+L+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+%5BOP01-001%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
