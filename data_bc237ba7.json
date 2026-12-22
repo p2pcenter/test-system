@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-22 09:50:18 UTC",
+  "datetime": "2026-12-22 17:23:16 UTC",
   "cid": "bc237ba7",
   "name": "Perona [OP06-021] P01",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,400",
-  "price_int": 7400,
+  "price": "¥7,300",
+  "price_int": 7300,
   "prev_price": "¥7,400",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3884a145-2fe3-44e4-8f58-9326a7edd2fe/4959519.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/754f1af3-0adf-4ef4-ab95-72c167f481d9/6249060.jpeg?size=m",
   "history": [
-    {
-      "t": 1796143276,
-      "p": 8500
-    },
     {
       "t": 1796220554,
       "p": 8000
@@ -56,6 +52,10 @@
     {
       "t": 1797704148,
       "p": 7400
+    },
+    {
+      "t": 1797960860,
+      "p": 7300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Perona+L-P+%5BOP06-021%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

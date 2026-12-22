@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-22 09:50:18 UTC",
+  "datetime": "2026-12-22 17:23:16 UTC",
   "cid": "e39f70cb",
   "name": "Zoro UC [OP07-113]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,000",
-  "price_int": 7000,
+  "price": "¥6,900",
+  "price_int": 6900,
   "prev_price": "¥7,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/3c3a6780-0972-492a-abf4-63718992f7b4/4410930.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6da639ac-133e-431c-911a-7d9c8b61ce8b/520819.jpeg?size=m",
   "history": [
     {
       "t": 1795755145,
@@ -48,6 +48,10 @@
     {
       "t": 1797853240,
       "p": 7000
+    },
+    {
+      "t": 1797960500,
+      "p": 6900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=UC+%5BOP07-113%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
