@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-23 02:42:59 UTC",
+  "datetime": "2026-12-23 09:33:31 UTC",
   "cid": "2a65c2d1",
   "name": "Zoro (Juro)",
   "code": "OP05-067",
   "rarity": "R",
-  "price": "¥36,999",
-  "price_int": 36999,
+  "price": "¥36,900",
+  "price_int": 36900,
   "prev_price": "¥36,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/8135e71e-9971-4530-b4f4-8ac23396e91d/5504596.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a4007f84-fde4-48a5-a54b-cd7c96d85e08/4149928.jpeg?size=m",
   "history": [
     {
       "t": 1796036938,
@@ -80,6 +80,10 @@
     {
       "t": 1797933521,
       "p": 36999
+    },
+    {
+      "t": 1798018623,
+      "p": 36900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%82%BE%E3%83%AD%E5%8D%81%E9%83%8E+R-SPC&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
