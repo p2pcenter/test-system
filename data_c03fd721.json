@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-24 09:08:11 UTC",
+  "datetime": "2026-12-24 16:43:41 UTC",
   "cid": "c03fd721",
   "name": "Dragon [OP07-015]",
   "code": "OP07-015",
   "rarity": "C",
-  "price": "¥16,300",
-  "price_int": 16300,
+  "price": "¥16,400",
+  "price_int": 16400,
   "prev_price": "¥16,300",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/5e6aebfe-b3b3-4b97-acda-5b6a4b600220/7959843.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6ab23efd-08da-4498-9be0-93a53bf93437/8632552.jpeg?size=m",
   "history": [
     {
       "t": 1796220180,
@@ -44,6 +44,10 @@
     {
       "t": 1797490606,
       "p": 16300
+    },
+    {
+      "t": 1798131129,
+      "p": 16400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BOP07-015%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
