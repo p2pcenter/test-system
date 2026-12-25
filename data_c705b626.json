@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-25 02:09:46 UTC",
+  "datetime": "2026-12-25 09:19:43 UTC",
   "cid": "c705b626",
   "name": "Law [ST10-001] T05",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,100",
-  "price_int": 4100,
+  "price": "¥4,099",
+  "price_int": 4099,
   "prev_price": "¥4,100",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/86aade1a-232d-4690-94c9-d8f71286c662/4707151.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/421f2f13-69e8-4b1d-9936-4b62026e8615/8010687.jpeg?size=m",
   "history": [
     {
       "t": 1795665530,
@@ -32,6 +32,10 @@
     {
       "t": 1798149691,
       "p": 4100
+    },
+    {
+      "t": 1798190688,
+      "p": 4099
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Trafalgar+Law+L+%5BST10-001%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

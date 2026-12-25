@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-25 02:09:46 UTC",
+  "datetime": "2026-12-25 09:19:43 UTC",
   "cid": "f2244ef9",
   "name": "Luffy [P-043] L35",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥26,000",
-  "price_int": 26000,
-  "prev_price": "¥29,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/85d13c00-2cc4-4bb8-b33b-0cac82f25f93/2946352.jpeg?size=m",
+  "price": "¥25,000",
+  "price_int": 25000,
+  "prev_price": "¥26,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c1bfce8e-ea52-44de-8074-360c81e3951c/6564221.jpeg?size=m",
   "history": [
     {
       "t": 1796220565,
@@ -132,6 +132,10 @@
     {
       "t": 1798165057,
       "p": 26000
+    },
+    {
+      "t": 1798190542,
+      "p": 25000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey+D+Luffy+p043&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=4",
