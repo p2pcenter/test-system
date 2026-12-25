@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-25 09:19:43 UTC",
+  "datetime": "2026-12-25 16:44:38 UTC",
   "cid": "e3fb11a1",
   "name": "Portgas D. Ace [EB02-028]",
   "code": "EB02-028",
   "rarity": "C",
-  "price": "¥17,499",
-  "price_int": 17499,
+  "price": "¥17,300",
+  "price_int": 17300,
   "prev_price": "¥17,499",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e5c5e0a2-ecef-4d68-9ed0-2ff586d054b5/8458556.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c3dc8764-279f-432f-a950-df644a87f42f/4149928.jpeg?size=m",
   "history": [
     {
       "t": 1796408452,
@@ -52,6 +52,10 @@
     {
       "t": 1798149215,
       "p": 17499
+    },
+    {
+      "t": 1798217147,
+      "p": 17300
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-SPC+%5BEB02-028&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
