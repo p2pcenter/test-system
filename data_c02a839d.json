@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-26 02:01:30 UTC",
+  "datetime": "2026-12-26 08:54:25 UTC",
   "cid": "c02a839d",
   "name": "Sabo [OP07-118]",
   "code": "OP07-118",
   "rarity": "C",
-  "price": "¥15,555",
-  "price_int": 15555,
+  "price": "¥15,800",
+  "price_int": 15800,
   "prev_price": "¥15,555",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/55449e0d-5bc0-4d4a-86ff-afb28b66ad99/5791759.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/f11105a4-b5e7-45ca-b076-399d254e981f.webp?size=m",
   "history": [
     {
       "t": 1796317050,
@@ -44,6 +44,10 @@
     {
       "t": 1798103861,
       "p": 15555
+    },
+    {
+      "t": 1798275790,
+      "p": 15800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP07-118%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
