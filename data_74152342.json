@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-26 08:54:25 UTC",
+  "datetime": "2026-12-26 15:31:28 UTC",
   "cid": "74152342",
   "name": "Marshall D. Teach",
   "code": "OP09-093",
   "rarity": "SR",
-  "price": "¥22,800",
-  "price_int": 22800,
+  "price": "¥18,900",
+  "price_int": 18900,
   "prev_price": "¥22,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/1341d22d-57e5-44d0-ad0c-47c92b185e42/7438267.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/d9b0f347-cd82-4438-8797-4b47ffacf12a.webp?size=m",
   "history": [
     {
       "t": 1796375567,
@@ -84,6 +84,10 @@
     {
       "t": 1798018729,
       "p": 22800
+    },
+    {
+      "t": 1798299412,
+      "p": 18900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BOP09-093%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

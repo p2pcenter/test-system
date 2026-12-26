@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-26 08:54:25 UTC",
+  "datetime": "2026-12-26 15:31:28 UTC",
   "cid": "703f6778",
   "name": " Zoro sanji [ST12-001] Z06",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,900",
-  "price_int": 4900,
+  "price": "¥4,899",
+  "price_int": 4899,
   "prev_price": "¥4,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/efe4a1d6-8415-4f92-96d0-e85cc8739145/8052892.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/901a5a07-c5b0-4c6e-a099-701b882f53aa/7746341.jpeg?size=m",
   "history": [
     {
       "t": 1796463647,
@@ -80,6 +80,10 @@
     {
       "t": 1798078618,
       "p": 4900
+    },
+    {
+      "t": 1798299367,
+      "p": 4899
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=ST12-001&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
