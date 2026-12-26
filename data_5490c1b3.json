@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-26 15:31:28 UTC",
+  "datetime": "2026-12-26 19:55:30 UTC",
   "cid": "5490c1b3",
   "name": "Nami [OP01-016]",
   "code": "OP01-016",
   "rarity": "C",
-  "price": "¥36,900",
-  "price_int": 36900,
+  "price": "¥35,500",
+  "price_int": 35500,
   "prev_price": "¥36,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/dda4d1ec-5d4b-4ca4-abed-13ce87e8c065/639980.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/ad741f69-48ae-4e11-8b0a-0b56f94d7fda/5084508.jpeg?size=m",
   "history": [
     {
       "t": 1796518655,
@@ -72,6 +72,10 @@
     {
       "t": 1798217098,
       "p": 36900
+    },
+    {
+      "t": 1798315000,
+      "p": 35500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=R-SPC+%5BOP01-016%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

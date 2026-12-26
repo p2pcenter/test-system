@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-26 15:31:28 UTC",
+  "datetime": "2026-12-26 19:55:30 UTC",
   "cid": "8ba569e2",
   "name": "Boa Hancock [PRB02-017]",
   "code": "PRB02-017",
   "rarity": "C",
-  "price": "¥6,000",
-  "price_int": 6000,
+  "price": "¥7,500",
+  "price_int": 7500,
   "prev_price": "¥6,000",
   "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/ab34aa64-290e-40c6-96ee-86bd9e972c4f.webp?size=m",
   "history": [
@@ -68,6 +68,10 @@
     {
       "t": 1798103890,
       "p": 6000
+    },
+    {
+      "t": 1798315316,
+      "p": 7500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+SR-P+%5BPRB02-017%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
