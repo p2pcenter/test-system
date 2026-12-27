@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-27 16:47:22 UTC",
+  "datetime": "2026-12-27 21:14:49 UTC",
   "cid": "2b789620",
   "name": "Saint Ju Peter [OP13-084] S50",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥11,000",
-  "price_int": 11000,
+  "price": "¥10,999",
+  "price_int": 10999,
   "prev_price": "¥11,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/acdcaf35-b99c-425c-a56a-b7a21650261c/8282251.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/ccf1700c-25ab-4982-be22-d11dff316837/6013736.jpeg?size=m",
   "history": [
     {
       "t": 1791396585,
@@ -28,6 +28,10 @@
     {
       "t": 1797354107,
       "p": 11000
+    },
+    {
+      "t": 1798406337,
+      "p": 10999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Saint+Shepherd+Ju+Peter+R-P+%5BOP13-084%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
