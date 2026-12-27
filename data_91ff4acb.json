@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-27 02:43:12 UTC",
+  "datetime": "2026-12-27 09:48:58 UTC",
   "cid": "91ff4acb",
   "name": "Shanks [ST16-004]",
   "code": "ST16-004",
   "rarity": "C",
-  "price": "¥21,800",
-  "price_int": 21800,
+  "price": "¥22,800",
+  "price_int": 22800,
   "prev_price": "¥21,800",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/c1db2a89-e2ab-4f5c-85b9-50712a9fa6a9/180981.jpeg?size=m",
   "history": [
@@ -44,6 +44,10 @@
     {
       "t": 1797745300,
       "p": 21800
+    },
+    {
+      "t": 1798365465,
+      "p": 22800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Shanks+SR-SPC+%5BST16-004%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

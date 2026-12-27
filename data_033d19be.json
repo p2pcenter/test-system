@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-27 02:43:12 UTC",
+  "datetime": "2026-12-27 09:48:58 UTC",
   "cid": "033d19be",
   "name": "Luffy [ST26-005]",
   "code": "ST26-005",
   "rarity": "C",
-  "price": "¥34,900",
-  "price_int": 34900,
+  "price": "¥35,000",
+  "price_int": 35000,
   "prev_price": "¥34,900",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2f59b2ee-cc4d-44d2-8a8a-dbefb92172a6/6924793.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2c0288e5-6846-4321-8e9f-e90bca5adc30/6113000.jpeg?size=m",
   "history": [
     {
       "t": 1796496247,
@@ -96,6 +96,10 @@
     {
       "t": 1798217646,
       "p": 34900
+    },
+    {
+      "t": 1798364961,
+      "p": 35000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BST26-005%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
