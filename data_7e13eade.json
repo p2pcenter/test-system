@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-28 01:28:23 UTC",
+  "datetime": "2026-12-28 08:43:04 UTC",
   "cid": "7e13eade",
   "name": "Perona [OP06-093] P03",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥14,999",
-  "price_int": 14999,
+  "price": "¥14,900",
+  "price_int": 14900,
   "prev_price": "¥14,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6f53b1fd-3d54-4c57-bfb0-37a3f7001fbd/4975190.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/96d73e46-380f-4e71-81a3-b7edf2fbd346/6249060.jpeg?size=m",
   "history": [
     {
       "t": 1796316626,
@@ -28,6 +28,10 @@
     {
       "t": 1797408207,
       "p": 14999
+    },
+    {
+      "t": 1798447564,
+      "p": 14900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Perona+SR-P+%5BOP06-093%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

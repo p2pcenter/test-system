@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-28 01:28:23 UTC",
+  "datetime": "2026-12-28 08:43:04 UTC",
   "cid": "03ed33d7",
   "name": "Luffy [ST21-001] L14",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,450",
-  "price_int": 4450,
+  "price": "¥4,200",
+  "price_int": 4200,
   "prev_price": "¥4,450",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6d026607-eccc-472a-8365-449fbe85646e/180981.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/0ee600a1-5f9f-4418-9db1-9580132a61cf/5578125.jpeg?size=m",
   "history": [
     {
       "t": 1796674520,
@@ -52,6 +52,10 @@
     {
       "t": 1798275834,
       "p": 4450
+    },
+    {
+      "t": 1798447516,
+      "p": 4200
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Monkey.D.Luffy+L+%5BST21-001%5D%28Start+Deck+EX+%22Gear+5%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
