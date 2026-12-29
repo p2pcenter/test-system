@@ -1,18 +1,14 @@
 {
-  "datetime": "2026-12-29 10:25:22 UTC",
+  "datetime": "2026-12-29 18:13:05 UTC",
   "cid": "97d1fefe",
   "name": "Luffy [OP11-118] L12",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,480",
-  "price_int": 5480,
-  "prev_price": "¥5,800",
-  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/b800264d-6d3a-4364-9996-9c5a54b86dd3.webp?size=m",
+  "price": "¥5,900",
+  "price_int": 5900,
+  "prev_price": "¥5,480",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/526d54e0-38b9-4c5f-8c36-a455d00cdc52/7959843.jpeg?size=m",
   "history": [
-    {
-      "t": 1796758231,
-      "p": 6000
-    },
     {
       "t": 1796840411,
       "p": 5900
@@ -80,6 +76,10 @@
     {
       "t": 1798540055,
       "p": 5480
+    },
+    {
+      "t": 1798568501,
+      "p": 5900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+sec-p+OP11-118&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
