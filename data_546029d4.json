@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-29 02:45:43 UTC",
+  "datetime": "2026-12-29 10:25:22 UTC",
   "cid": "546029d4",
   "name": "Yamato SEC [OP01-12",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥8,500",
-  "price_int": 8500,
+  "price": "¥8,400",
+  "price_int": 8400,
   "prev_price": "¥8,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e089dd62-3d29-4702-9562-bb67d6dfcac4/7973653.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/9183d2ff-ea1f-411b-ae5a-6540ca5e724f/65045.jpeg?size=m",
   "history": [
     {
       "t": 1790180245,
@@ -36,6 +36,10 @@
     {
       "t": 1798250835,
       "p": 8500
+    },
+    {
+      "t": 1798540277,
+      "p": 8400
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Yamato+SEC+%5BOP01-121%5D%28Premium+Booster+%22One+Piece+Card+The+Best%22%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
