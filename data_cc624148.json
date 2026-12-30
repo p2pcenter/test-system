@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-29 23:51:25 UTC",
+  "datetime": "2026-12-30 04:56:39 UTC",
   "cid": "cc624148",
   "name": "Event [OP13-076] E05",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,500",
-  "price_int": 9500,
+  "price": "¥9,900",
+  "price_int": 9900,
   "prev_price": "¥9,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/481b328e-7876-4117-959d-418b4782f66b/410742.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/09d10bf2-f4b8-41a4-9b96-ecaaaaae7e9e/5503460.jpeg?size=m",
   "history": [
     {
       "t": 1796840203,
@@ -40,6 +40,10 @@
     {
       "t": 1798568246,
       "p": 9500
+    },
+    {
+      "t": 1798607189,
+      "p": 9900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP13-076&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
