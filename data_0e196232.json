@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-30 12:35:17 UTC",
+  "datetime": "2026-12-30 20:02:06 UTC",
   "cid": "0e196232",
   "name": "Luffy [OP11-040] L10",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥5,400",
-  "price_int": 5400,
-  "prev_price": "¥5,398",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6bfc5cd4-22e5-403b-b6b8-269fba833ad3/7973653.jpeg?size=m",
+  "price": "¥5,700",
+  "price_int": 5700,
+  "prev_price": "¥5,400",
+  "image_url": "https://cdn.snkrdunk.com/upload_bg_removed/ecda4aa9-a219-43c8-b743-883229d65641.webp?size=m",
   "history": [
     {
       "t": 1796840767,
@@ -88,6 +88,10 @@
     {
       "t": 1798634833,
       "p": 5400
+    },
+    {
+      "t": 1798661797,
+      "p": 5700
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Luffy+l-p+OP11-040&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

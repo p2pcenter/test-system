@@ -1,11 +1,11 @@
 {
-  "datetime": "2026-12-30 12:35:17 UTC",
+  "datetime": "2026-12-30 20:02:06 UTC",
   "cid": "3b525150",
   "name": "Sengoku",
   "code": "OP07-046",
   "rarity": "R",
-  "price": "¥11,800",
-  "price_int": 11800,
+  "price": "¥11,500",
+  "price_int": 11500,
   "prev_price": "¥11,800",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2e2e90b3-0ebb-4e3b-b0e1-106145186a36/918821.jpeg?size=m",
   "history": [
@@ -32,6 +32,10 @@
     {
       "t": 1798540294,
       "p": 11800
+    },
+    {
+      "t": 1798661751,
+      "p": 11500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Sengoku+R-SPC++%5BOP07-046%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
