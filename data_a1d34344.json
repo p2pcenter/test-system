@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-30 04:56:39 UTC",
+  "datetime": "2026-12-30 12:35:17 UTC",
   "cid": "a1d34344",
   "name": "Nami [OP11-106] N04",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,180",
-  "price_int": 9180,
+  "price": "¥9,099",
+  "price_int": 9099,
   "prev_price": "¥9,180",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/f95b4ac8-d8ce-49b8-9c98-dc038c7bd170/3411937.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/7a8caac7-7600-4d0f-add5-0b48057f333a/7493262.jpeg?size=m",
   "history": [
     {
       "t": 1796546015,
@@ -32,6 +32,10 @@
     {
       "t": 1798568777,
       "p": 9180
+    },
+    {
+      "t": 1798634807,
+      "p": 9099
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=OP11-106&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
