@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-31 22:28:34 UTC",
+  "datetime": "2027-01-01 03:04:20 UTC",
   "cid": "0b8c6ec6",
   "name": "Luffy [P09-061] L07",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥9,999",
-  "price_int": 9999,
+  "price": "¥10,000",
+  "price_int": 10000,
   "prev_price": "¥9,999",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/574f7257-7a7e-4c72-8d1f-d09c191d2c1e/8038753.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b64d819b-3036-4738-bbc9-04f11d961d8a/2179750.jpeg?size=m",
   "history": [
     {
       "t": 1796790392,
@@ -88,6 +88,10 @@
     {
       "t": 1798680296,
       "p": 9999
+    },
+    {
+      "t": 1798773428,
+      "p": 10000
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=luffy+L-P+P09-061&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

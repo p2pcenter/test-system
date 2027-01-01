@@ -1,13 +1,13 @@
 {
-  "datetime": "2026-12-31 22:28:34 UTC",
+  "datetime": "2027-01-01 03:04:20 UTC",
   "cid": "7106e929",
   "name": "Zoro L-P [OP12-020]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥7,500",
-  "price_int": 7500,
+  "price": "¥9,500",
+  "price_int": 9500,
   "prev_price": "¥7,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/dddda9f4-3b57-4ce2-a1d7-a1e723071710/5650662.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/d5ac3c8d-9b20-4355-8089-8909ca7e3361/2734689.jpeg?size=m",
   "history": [
     {
       "t": 1797008139,
@@ -44,6 +44,10 @@
     {
       "t": 1798540369,
       "p": 7500
+    },
+    {
+      "t": 1798773219,
+      "p": 9500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=L-P+%5BOP12-020%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
