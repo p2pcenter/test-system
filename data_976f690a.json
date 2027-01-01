@@ -1,18 +1,14 @@
 {
-  "datetime": "2027-01-01 03:04:20 UTC",
+  "datetime": "2027-01-01 11:38:17 UTC",
   "cid": "976f690a",
   "name": "Zoro  SEC [OP06-118]",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥4,000",
-  "price_int": 4000,
+  "price": "¥3,900",
+  "price_int": 3900,
   "prev_price": "¥4,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/68f5c88a-75c3-4397-aca4-547132c8b6b3/5646191.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/1401dd7d-0404-45f4-971d-c3ed52a0dd11/7940064.jpeg?size=m",
   "history": [
-    {
-      "t": 1797008688,
-      "p": 3900
-    },
     {
       "t": 1797064656,
       "p": 3950
@@ -68,6 +64,10 @@
     {
       "t": 1798756741,
       "p": 4000
+    },
+    {
+      "t": 1798803927,
+      "p": 3900
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=%E3%83%AD%E3%83%AD%E3%83%8E%E3%82%A2%E3%83%BB%E3%82%BE%E3%83%AD+SEC+%5BOP06-118%5D+%28%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%91%E3%83%83%E3%82%AF+%E5%8F%8C%E7%92%A7%E3%81%AE%E8%A6%87%E8%80%85%29&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
