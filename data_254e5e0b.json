@@ -1,11 +1,11 @@
 {
-  "datetime": "2027-01-01 11:38:17 UTC",
+  "datetime": "2027-01-01 19:27:37 UTC",
   "cid": "254e5e0b",
   "name": "Gol D. Roger (Wanted)",
   "code": "OP09-118",
   "rarity": "SEC",
-  "price": "¥22,000",
-  "price_int": 22000,
+  "price": "¥21,999",
+  "price_int": 21999,
   "prev_price": "¥22,000",
   "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/a732d400-6962-4ecf-88c6-713a6f02c993/5602204.jpeg?size=m",
   "history": [
@@ -56,6 +56,10 @@
     {
       "t": 1798735413,
       "p": 22000
+    },
+    {
+      "t": 1798832132,
+      "p": 21999
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SEC-SPC+%5BOP09-118%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
