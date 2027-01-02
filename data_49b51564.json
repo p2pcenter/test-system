@@ -1,13 +1,13 @@
 {
-  "datetime": "2027-01-02 00:53:36 UTC",
+  "datetime": "2027-01-02 07:29:46 UTC",
   "cid": "49b51564",
   "name": "Rob Lucci",
   "code": "OP05-093",
   "rarity": "SR",
-  "price": "¥10,000",
-  "price_int": 10000,
+  "price": "¥10,800",
+  "price_int": 10800,
   "prev_price": "¥10,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/89ab500f-bbc8-4419-be6d-0aa760e60a54/7102524.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/5f52167d-7ff1-4967-89e0-1534a7993c2e/7318098.jpeg?size=m",
   "history": [
     {
       "t": 1797008558,
@@ -36,6 +36,10 @@
     {
       "t": 1798803651,
       "p": 10000
+    },
+    {
+      "t": 1798875812,
+      "p": 10800
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=SR-SPC+%5BOP05-093&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
