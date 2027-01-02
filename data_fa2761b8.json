@@ -1,18 +1,14 @@
 {
-  "datetime": "2027-01-02 07:29:46 UTC",
+  "datetime": "2027-01-02 14:45:46 UTC",
   "cid": "fa2761b8",
   "name": "Boa Hancock [OP12-014]",
   "code": "OP12-014",
   "rarity": "C",
-  "price": "¥60,000",
-  "price_int": 60000,
-  "prev_price": "¥58,000",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/f9f8b180-1798-4e6d-a864-3860e5b67879/5646191.jpeg?size=m",
+  "price": "¥57,500",
+  "price_int": 57500,
+  "prev_price": "¥60,000",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/135612af-e580-4a23-b243-137d317f22b9/1762812.jpeg?size=m",
   "history": [
-    {
-      "t": 1797064990,
-      "p": 49500
-    },
     {
       "t": 1797171303,
       "p": 50000
@@ -112,6 +108,10 @@
     {
       "t": 1798875328,
       "p": 60000
+    },
+    {
+      "t": 1798901382,
+      "p": 57500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Boa+Hancock+SR-SPC+%5BOP12-014%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

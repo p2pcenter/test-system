@@ -1,18 +1,14 @@
 {
-  "datetime": "2027-01-02 07:29:46 UTC",
+  "datetime": "2027-01-02 14:45:46 UTC",
   "cid": "34d7a776",
   "name": "Law [OP10-119] T02",
   "code": "CUSTOM",
   "rarity": "C",
-  "price": "¥6,500",
-  "price_int": 6500,
+  "price": "¥6,480",
+  "price_int": 6480,
   "prev_price": "¥6,500",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/2d88e5d5-62fe-4aed-9d6c-e68a3e0a6d99/7940064.jpeg?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/59f2b14d-673b-400e-b5fa-c64efcff14cd/4502337.jpeg?size=m",
   "history": [
-    {
-      "t": 1796840044,
-      "p": 7499
-    },
     {
       "t": 1797171433,
       "p": 7300
@@ -44,6 +40,10 @@
     {
       "t": 1798832006,
       "p": 6500
+    },
+    {
+      "t": 1798901793,
+      "p": 6480
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Trafalgar+Law+SEC-P+%5BOP10-119%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",

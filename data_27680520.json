@@ -1,13 +1,13 @@
 {
-  "datetime": "2027-01-02 07:29:46 UTC",
+  "datetime": "2027-01-02 14:45:46 UTC",
   "cid": "27680520",
   "name": "Uta [EB03-003]",
   "code": "EB03-003",
   "rarity": "C",
-  "price": "¥49,800",
-  "price_int": 49800,
+  "price": "¥50,500",
+  "price_int": 50500,
   "prev_price": "¥49,800",
-  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/d7c620a9-217a-44f9-a008-bc1b5fc87425/8557590.png?size=m",
+  "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/b6355046-5b1c-42fe-9efc-a4fe7f428e3d/8563741.jpeg?size=m",
   "history": [
     {
       "t": 1796463417,
@@ -84,6 +84,10 @@
     {
       "t": 1798803795,
       "p": 49800
+    },
+    {
+      "t": 1798901368,
+      "p": 50500
     }
   ],
   "product_url": "https://snkrdunk.com/search?keywords=Uta+SR-SPC+%5BEB03-003%5D&sort=price_low&itemConditions=psa_10&isSaleOnly=true&page=1",
